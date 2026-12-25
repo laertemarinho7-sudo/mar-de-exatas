@@ -10,6 +10,7 @@ h1,h2,h3{font-family:Sora,Arial,sans-serif;line-height:1.08;margin:0}a{color:inh
 .w{max-width:1180px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 22px;border-radius:99px;border:2px solid var(--roxo);background:var(--roxo);color:#fff;font-weight:700;text-decoration:none;cursor:pointer;text-align:center}.bt.v{background:transparent;border-color:currentColor;color:inherit}
 :focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--azul)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,small{overflow-wrap:break-word}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <main id="inicio">
@@ -25,6 +26,7 @@ h1,h2,h3{font-family:Sora,Arial,sans-serif;line-height:1.08;margin:0}a{color:inh
 .habs{list-style:none;margin:0;padding:0;display:grid;gap:8px}.habs a{display:grid;grid-template-columns:3.3em 1fr auto;gap:12px;align-items:center;min-height:58px;padding:9px 18px;border-radius:16px;text-decoration:none;border:2px solid color-mix(in srgb,var(--t) 28%,transparent)}
 .habs b{font:800 22px Sora,Arial}.habs small{font-size:14px;opacity:.86}.habs a:hover{border-color:var(--t)}.habs .ok{background:#fff;color:var(--noite);border-color:#fff}.habs .ok b{color:var(--roxo)}.habs .ok small{background:var(--azul);color:#fff;opacity:1;border-radius:99px;padding:4px 12px;font-weight:700}
 .vazio{color:#fff;padding-block:30px 90px;font-size:19px}footer{background:var(--preto);color:var(--lilas);padding:34px 0 60px}
+@media(max-width:440px){.habs a{grid-template-columns:2.6em 1fr!important}.habs small{grid-column:2;justify-self:start}.pronta .bt{flex-basis:100%}}
 @media(max-width:760px){.faixa .w{grid-template-columns:1fr}.habs a{padding-inline:14px;grid-template-columns:2.7em 1fr auto}}
 </style>
 <header class="ceu w"><h1>Mar de<br>Exatas</h1><p class="sub">Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho.</p>
@@ -51,6 +53,7 @@ h1,h2,h3{font-family:Sora,Arial,sans-serif;line-height:1.08;margin:0}a{color:inh
 <style>
 #leitor{position:fixed;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr);background:#fff}#palco{min-height:0;overflow:hidden}.barra{background:var(--preto);color:#fff;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:8px clamp(12px,3vw,26px)}.barra b{flex:1 1 170px}.barra .bt{min-height:44px;padding:8px 18px}#leitor iframe{width:100%;height:100%;border:0;display:block}
 #folha{overflow:auto;background:var(--claro);padding:22px 16px 50px}#folha .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:30px;align-items:start}#folha img{width:100%;border-radius:10px;box-shadow:0 10px 34px #0B103338;background:#fff}#folha h2{font-size:28px;margin-bottom:14px}#folha ol{padding-left:1.2em;margin:0 0 22px}#folha li{margin-bottom:8px}#folha .bt.v{color:var(--roxo)}
+@media(max-width:480px){.barra{flex-wrap:nowrap;gap:8px}.barra b{flex:1 1 0;font-size:15px;line-height:1.25}.barra .bt{padding:7px 13px;font-size:15px;flex:none}}
 @media(max-width:760px){#folha .w{grid-template-columns:1fr;padding:0}}
 #aviso{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;max-width:560px;background:var(--noite);color:#fff;border:2px solid var(--lilas);border-radius:16px;padding:14px 20px;font-weight:700;z-index:9}
 </style>
