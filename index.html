@@ -46,7 +46,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 .viz{display:flex;justify-content:space-between;gap:12px;padding-bottom:60px;flex-wrap:wrap}.viz a{font-weight:700;min-height:44px;display:inline-flex;align-items:center;color:#4B27C4}
 @media(max-width:820px){.mats{grid-template-columns:1fr}.mat,.cinco .mat:nth-child(-n+2),.quatro .mat{grid-column:auto}.topo .w2{grid-template-columns:1fr}}
 </style>
-<div class="topo" id="topo"><div class="w"><a class="volta" href="#inicio">Todas as habilidades</a><div class="w2"><div class="n" id="fn"></div><div><h1 id="ft"></h1><p id="fd"></p></div></div></div></div>
+<div class="topo" id="topo"><div class="w"><a class="volta" href="#inicio">Página inicial</a><div class="w2"><div class="n" id="fn"></div><div><h1 id="ft"></h1><p id="fd"></p></div></div></div></div>
 <div class="w"><div class="mats" id="mats"></div><nav class="viz" id="viz" aria-label="Outras habilidades"></nav></div>
 </main>
 <main id="leitor" hidden>
@@ -74,30 +74,32 @@ const CAMPOS=[
  ['cartao','Cartão-resposta','Imprima, pinte e corrija pela câmera do celular.','Ver cartão'],
  ['gabarito','Gabarito','Respostas do simulado e o que rever em cada conteúdo.','Ver gabarito'],
  ['resolucao','Resolução','As 45 questões passo a passo, com o erro de cada alternativa.','Ver resolução']];
-const COR=[['#CFC3FF','#0B1033'],['#B3A0FF','#0B1033'],['#6D3BF5','#fff'],['#4B27C4','#fff'],['#2F5BFF','#fff'],['#1B2F8F','#fff'],['#090A14','#fff']];
-D.forEach((c,i)=>{c.i=i;c.itens=[...c.habilidades,c.simulado];c.itens.forEach(h=>{h.c=c;H.push(h)})});
+const COR=[['#CFC3FF','#0B1033'],['#B3A0FF','#0B1033'],['#6D3BF5','#fff'],['#4B27C4','#fff'],['#2F5BFF','#fff'],['#1B2F8F','#fff'],['#090A14','#fff'],['#F0EDFF','#0B1033']];
+D.push({nome:'Simulados completos',desc:'45 questões de todas as competências, misturadas como na prova, com capa, cartão-resposta e folha de rascunho.',geral:true,habilidades:[],itens:window.COMPLETOS||[]});
+D.forEach((c,i)=>{c.i=i;c.itens=c.itens||[...c.habilidades,c.simulado];c.itens.forEach(h=>{h.c=c;H.push(h)})});
+const GERAL=D[D.length-1],ehSim=h=>h.c.geral||h===h.c.simulado,totSim=GERAL.itens.filter(h=>h.simulado).length;
 const pronto=h=>CAMPOS.some(([k])=>h[k]),acha=id=>H.find(h=>h.id===id);
 const onda=n=>{let p='';for(let x=0;x<=1000;x+=20)p+=`L${x} ${(46+34*Math.sin(x/1000*Math.PI*2*(1.2+n%3*.3)+n*1.7)).toFixed(1)}`;return`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100${p}L1000 100Z"/></svg>`};
 const cor=(e,c)=>{e.style.setProperty('--f',COR[c.i][0]);e.style.setProperty('--t',COR[c.i][1])};
 
 const lista=()=>{
   const t=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=t($('busca').value.trim());
-  $('mar').innerHTML=D.map(c=>{const its=c.itens.filter(h=>!q||(/^h\d+$/.test(q)?h.id===q:t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome).includes(q)));
-    return its.length?`<section class="faixa" style="--f:${COR[c.i][0]};--t:${COR[c.i][1]}">${onda(c.i)}<div class="w"><div><p class="c">Competência ${c.i+1}</p><h2>${c.nome}</h2><p class="d">${c.desc}</p></div><ul class="habs">${its.map(h=>`<li><a href="#${h.id}" class="${pronto(h)?'ok':''}"><b>${h.cod}</b><span>${h.nome}</span><small>${pronto(h)?'Disponível':'Em breve'}</small></a></li>`).join('')}</ul></div></section>`:''}).join('');
+  $('mar').innerHTML=[GERAL,...D.slice(0,-1)].map(c=>{const its=c.itens.filter(h=>!q||(/^[hs]\d+$/.test(q)?h.id===q:t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome).includes(q)));
+    return its.length?`<section class="faixa" style="--f:${COR[c.i][0]};--t:${COR[c.i][1]}">${onda(c.i)}<div class="w"><div><p class="c">${c.geral?'Para treinar a prova inteira':'Competência '+(c.i+1)}</p><h2>${c.nome}</h2><p class="d">${c.desc}</p></div><ul class="habs">${its.map(h=>`<li><a href="#${h.id}" class="${pronto(h)?'ok':''}"><b>${h.cod}</b><span>${h.nome}</span><small>${pronto(h)?'Disponível':'Em breve'}</small></a></li>`).join('')}</ul></div></section>`:''}).join('');
   $('vazio').hidden=!!$('mar').innerHTML;$('mar').hidden=!$('mar').innerHTML;
 };
 $('busca').oninput=lista;lista();
-const hs=D.flatMap(c=>c.habilidades),np=hs.filter(pronto).length;$('conta').textContent=np===hs.length?`${np} habilidades completas e ${D.length} simulados de competência.`:`${np} de ${hs.length} habilidades ${np===1?'disponível':'disponíveis'}. Novos materiais entram aqui conforme ficam prontos.`;
+const hs=D.flatMap(c=>c.habilidades),np=hs.filter(pronto).length;$('conta').textContent=np===hs.length?`${np} habilidades completas, ${D.length-1} simulados de competência e ${totSim} ${totSim===1?'simulado completo':'simulados completos'}.`:`${np} de ${hs.length} habilidades ${np===1?'disponível':'disponíveis'}. Novos materiais entram aqui conforme ficam prontos.`;
 
-$('prontas').innerHTML=H.filter(pronto).map(h=>`<article class="pronta"><b>${h.cod}</b><div><h2>${h===h.c.simulado?'Simulado: '+h.c.nome:h.nome}</h2><p>${h.desc}</p></div><div class="acoes">${CAMPOS.filter(([k,,,b])=>h[k]&&b).map(([k,n],i)=>`<a class="bt${i?' v':''}" href="#${h.id}-${k}">${n}</a>`).join('')}<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></article>`).join('');
+$('prontas').innerHTML=[...GERAL.itens,...H.filter(h=>!h.c.geral)].filter(pronto).map(h=>`<article class="pronta"><b>${h.cod}</b><div><h2>${h===h.c.simulado?'Simulado: '+h.c.nome:h.nome}</h2><p>${h.desc}</p></div><div class="acoes">${CAMPOS.filter(([k,,,b])=>h[k]&&b).map(([k,n],i)=>`<a class="bt${i?' v':''}" href="#${h.id}-${k}">${n}</a>`).join('')}<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></article>`).join('');
 $('escolhas').innerHTML=H.filter(h=>h.cartao).map(h=>`<a class="bt" href="#${h.id}-corrigir">${h.cod}</a>`).join('');
 $('corrigir').onclick=()=>{const e=$('escolha');e.hidden=!e.hidden;$('corrigir').setAttribute('aria-expanded',!e.hidden)};
 $('busca').addEventListener('input',()=>$('prontas').hidden=!!$('busca').value.trim());
 
 const ficha=h=>{
   cor($('topo'),h.c);$('fn').textContent=h.cod;$('ft').textContent=h.nome;$('fd').textContent=h.desc;
-  $('mats').className='mats '+(h===h.c.simulado?'quatro':'cinco');$('mats').innerHTML=CAMPOS.filter(([k])=>!(h===h.c.simulado&&k==='material')).map(([k,n,d,b])=>{const m=h[k];
-    if(h===h.c.simulado)d=d.replace('desta habilidade','desta competência');
+  $('mats').className='mats '+(ehSim(h)?'quatro':'cinco');$('mats').innerHTML=CAMPOS.filter(([k])=>!(ehSim(h)&&k==='material')).map(([k,n,d,b])=>{const m=h[k];
+    if(ehSim(h))d=d.replace('só desta habilidade',h.c.geral?'de todas as competências':'só desta competência');
     return m?`<article class="mat"><h2>${n}</h2><p>${d}</p><div class="acoes">${b?`<a class="bt" href="#${h.id}-${k}">${b}</a>`:''}${k==='cartao'&&m.ler?`<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a><button class="bt v" data-pdf="${m.pdf}">Baixar PDF</button>`:m.pdf?`<button class="bt v" data-pdf="${m.pdf}">Baixar PDF</button>`:''}</div></article>`
       :`<article class="mat off"><h2>${n}</h2><p>${d}</p><p class="em">Em preparação</p></article>`}).join('');
   const i=H.indexOf(h),a=H[i-1],p=H[i+1];$('viz').innerHTML=(a?`<a href="#${a.id}">Anterior: ${a.cod}</a>`:'<span></span>')+(p?`<a href="#${p.id}">Próxima: ${p.cod}</a>`:'');

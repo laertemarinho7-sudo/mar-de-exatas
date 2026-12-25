@@ -1050,3 +1050,92 @@ window.MATERIAIS=[
   }
  }
 ];
+window.COMPLETOS=[
+ {
+  "id": "s1",
+  "cod": "S1",
+  "nome": "Simulado completo 1",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral",
+  "simulado": {
+   "pdf": "s1/simulado-S01-caderno-do-aluno.pdf",
+   "web": "s1/simulado.html"
+  },
+  "cartao": {
+   "pdf": "s1/cartao-resposta-simulado-S01.pdf",
+   "img": "s1/cartao.png",
+   "ler": "s1/simulado.html#escanear"
+  },
+  "gabarito": {
+   "pdf": "s1/gabarito-simulado-S01.pdf",
+   "web": "s1/gabarito.html"
+  },
+  "resolucao": {
+   "pdf": "s1/resolucao-simulado-S01.pdf",
+   "web": "s1/resolucao.html"
+  }
+ },
+ {
+  "id": "s2",
+  "cod": "S2",
+  "nome": "Simulado completo 2",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s3",
+  "cod": "S3",
+  "nome": "Simulado completo 3",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s4",
+  "cod": "S4",
+  "nome": "Simulado completo 4",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s5",
+  "cod": "S5",
+  "nome": "Simulado completo 5",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s6",
+  "cod": "S6",
+  "nome": "Simulado completo 6",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s7",
+  "cod": "S7",
+  "nome": "Simulado completo 7",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s8",
+  "cod": "S8",
+  "nome": "Simulado completo 8",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s9",
+  "cod": "S9",
+  "nome": "Simulado completo 9",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ },
+ {
+  "id": "s10",
+  "cod": "S10",
+  "nome": "Simulado completo 10",
+  "desc": "45 questões das 7 competências, no formato da prova.",
+  "temas": "simulado prova completo geral"
+ }
+];
