@@ -84,14 +84,14 @@ const cor=(e,c)=>{e.style.setProperty('--f',COR[c.i][0]);e.style.setProperty('--
 
 const lista=()=>{
   const t=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=t($('busca').value.trim());
-  $('mar').innerHTML=[GERAL,...D.slice(0,-1)].map(c=>{const its=c.itens.filter(h=>!q||(/^[hs]\d+$/.test(q)?h.id===q:t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome).includes(q)));
-    return its.length?`<section class="faixa" style="--f:${COR[c.i][0]};--t:${COR[c.i][1]}">${onda(c.i)}<div class="w"><div><p class="c">${c.geral?'Para treinar a prova inteira':'Competência '+(c.i+1)}</p><h2>${c.nome}</h2><p class="d">${c.desc}</p></div><ul class="habs">${its.map(h=>`<li><a href="#${h.id}" class="${pronto(h)?'ok':''}"><b>${h.cod}</b><span>${h.nome}</span><small>${pronto(h)?'Disponível':'Em breve'}</small></a></li>`).join('')}</ul></div></section>`:''}).join('');
+  $('mar').innerHTML=D.map(c=>{const its=c.itens.filter(h=>!q||(/^[hs]\d+$/.test(q)?h.id===q:t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome).includes(q)));
+    return its.length?`<section class="faixa" style="--f:${COR[c.i][0]};--t:${COR[c.i][1]}">${onda(c.i)}<div class="w"><div><p class="c">${c.geral?'Depois das 7 competências':'Competência '+(c.i+1)}</p><h2>${c.nome}</h2><p class="d">${c.desc}</p></div><ul class="habs">${its.map(h=>`<li><a href="#${h.id}" class="${pronto(h)?'ok':''}"><b>${h.cod}</b><span>${h.nome}</span><small>${pronto(h)?'Disponível':'Em breve'}</small></a></li>`).join('')}</ul></div></section>`:''}).join('');
   $('vazio').hidden=!!$('mar').innerHTML;$('mar').hidden=!$('mar').innerHTML;
 };
 $('busca').oninput=lista;lista();
 const hs=D.flatMap(c=>c.habilidades),np=hs.filter(pronto).length;$('conta').textContent=np===hs.length?`${np} habilidades completas, ${D.length-1} simulados de competência e ${totSim} ${totSim===1?'simulado completo':'simulados completos'}.`:`${np} de ${hs.length} habilidades ${np===1?'disponível':'disponíveis'}. Novos materiais entram aqui conforme ficam prontos.`;
 
-$('prontas').innerHTML=[...GERAL.itens,...H.filter(h=>!h.c.geral)].filter(pronto).map(h=>`<article class="pronta"><b>${h.cod}</b><div><h2>${h===h.c.simulado?'Simulado: '+h.c.nome:h.nome}</h2><p>${h.desc}</p></div><div class="acoes">${CAMPOS.filter(([k,,,b])=>h[k]&&b).map(([k,n],i)=>`<a class="bt${i?' v':''}" href="#${h.id}-${k}">${n}</a>`).join('')}<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></article>`).join('');
+$('prontas').innerHTML=H.filter(pronto).map(h=>`<article class="pronta"><b>${h.cod}</b><div><h2>${h===h.c.simulado?'Simulado: '+h.c.nome:h.nome}</h2><p>${h.desc}</p></div><div class="acoes">${CAMPOS.filter(([k,,,b])=>h[k]&&b).map(([k,n],i)=>`<a class="bt${i?' v':''}" href="#${h.id}-${k}">${n}</a>`).join('')}<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></article>`).join('');
 $('escolhas').innerHTML=H.filter(h=>h.cartao).map(h=>`<a class="bt" href="#${h.id}-corrigir">${h.cod}</a>`).join('');
 $('corrigir').onclick=()=>{const e=$('escolha');e.hidden=!e.hidden;$('corrigir').setAttribute('aria-expanded',!e.hidden)};
 $('busca').addEventListener('input',()=>$('prontas').hidden=!!$('busca').value.trim());
