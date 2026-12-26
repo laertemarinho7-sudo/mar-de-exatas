@@ -1224,20 +1224,71 @@ window.COMPLETOS=[
   "cod": "S8",
   "nome": "Simulado completo 8",
   "desc": "45 questões das 7 competências, no formato da prova.",
-  "temas": "simulado prova completo geral"
+  "temas": "simulado prova completo geral",
+  "simulado": {
+   "pdf": "s8/simulado-S08-caderno-do-aluno.pdf",
+   "web": "s8/simulado.html"
+  },
+  "cartao": {
+   "pdf": "s8/cartao-resposta-simulado-S08.pdf",
+   "img": "s8/cartao.png",
+   "ler": "s8/simulado.html#escanear"
+  },
+  "gabarito": {
+   "pdf": "s8/gabarito-simulado-S08.pdf",
+   "web": "s8/gabarito.html"
+  },
+  "resolucao": {
+   "pdf": "s8/resolucao-simulado-S08.pdf",
+   "web": "s8/resolucao.html"
+  }
  },
  {
   "id": "s9",
   "cod": "S9",
   "nome": "Simulado completo 9",
   "desc": "45 questões das 7 competências, no formato da prova.",
-  "temas": "simulado prova completo geral"
+  "temas": "simulado prova completo geral",
+  "simulado": {
+   "pdf": "s9/simulado-S09-caderno-do-aluno.pdf",
+   "web": "s9/simulado.html"
+  },
+  "cartao": {
+   "pdf": "s9/cartao-resposta-simulado-S09.pdf",
+   "img": "s9/cartao.png",
+   "ler": "s9/simulado.html#escanear"
+  },
+  "gabarito": {
+   "pdf": "s9/gabarito-simulado-S09.pdf",
+   "web": "s9/gabarito.html"
+  },
+  "resolucao": {
+   "pdf": "s9/resolucao-simulado-S09.pdf",
+   "web": "s9/resolucao.html"
+  }
  },
  {
   "id": "s10",
   "cod": "S10",
   "nome": "Simulado completo 10",
   "desc": "45 questões das 7 competências, no formato da prova.",
-  "temas": "simulado prova completo geral"
+  "temas": "simulado prova completo geral",
+  "simulado": {
+   "pdf": "s10/simulado-S10-caderno-do-aluno.pdf",
+   "web": "s10/simulado.html"
+  },
+  "cartao": {
+   "pdf": "s10/cartao-resposta-simulado-S10.pdf",
+   "img": "s10/cartao.png",
+   "ler": "s10/simulado.html#escanear"
+  },
+  "gabarito": {
+   "pdf": "s10/gabarito-simulado-S10.pdf",
+   "web": "s10/gabarito.html"
+  },
+  "resolucao": {
+   "pdf": "s10/resolucao-simulado-S10.pdf",
+   "web": "s10/resolucao.html"
+  }
  }
 ];
