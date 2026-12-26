@@ -16,8 +16,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 <main id="inicio">
 <style>
 .ceu{color:#fff;padding-block:clamp(44px,9vh,96px) 40px}.ceu h1{font-size:clamp(56px,11vw,128px);font-weight:800;line-height:.94}.ceu .sub{font-size:clamp(19px,2.3vw,25px);color:var(--lilas);max-width:30em;margin:20px 0 30px}
-.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.busca{flex:1 1 270px;max-width:430px;min-height:52px;border:0;border-radius:99px;padding:0 24px;background:#fff;color:var(--noite)}.busca::placeholder{color:#565A7C}
-#escolha{margin-top:18px}#escolha p{font-weight:700;margin-bottom:10px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.busca{flex:1 1 100%;max-width:560px;text-overflow:ellipsis;min-height:52px;border:0;border-radius:99px;padding:0 24px;background:#fff;color:var(--noite)}.busca::placeholder{color:#565A7C}
 .conta{margin-top:26px;color:var(--lilas);font-weight:700}
 .prontas{margin-top:34px;display:grid;gap:14px}.pronta{background:#fff;color:var(--noite);border-radius:24px;padding:22px clamp(18px,3vw,30px);display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:center}.pronta>b{font:800 clamp(44px,6vw,68px)/1 Sora,Arial;color:var(--roxo)}.pronta h2{font-size:clamp(21px,2.4vw,27px)}.pronta .acoes{grid-column:1/-1;gap:9px;margin-top:10px}.pronta .bt.v{color:var(--roxo)}
 @media(max-width:600px){.pronta .bt{flex:1 1 44%;padding-inline:12px}}
@@ -30,11 +29,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 @media(max-width:760px){.faixa .w{grid-template-columns:1fr}.habs a{padding-inline:14px;grid-template-columns:2.7em 1fr auto}}
 </style>
 <header class="ceu w"><h1>Mar de<br>Exatas</h1><p class="sub">Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho.</p>
-<div class="acoes"><input class="busca" id="busca" type="search" placeholder="Buscar assunto ou habilidade" aria-label="Buscar assunto ou habilidade"><a class="bt" id="continuar" href="#h1">Começar pela H1</a><button class="bt v" id="corrigir" aria-expanded="false" aria-controls="escolha">Corrigir meu cartão</button></div>
-<div id="escolha" hidden><p>De qual simulado é o cartão?</p><div class="acoes" id="escolhas"></div></div>
+<div class="acoes"><input class="busca" id="busca" type="search" placeholder="Buscar habilidade, palavra ou competência" aria-label="Buscar habilidade, palavra ou competência"></div>
 <p class="conta" id="conta" role="status"></p><div class="prontas" id="prontas"></div></header>
 <div id="mar" style="padding-top:clamp(34px,6vw,84px)"></div>
-<p class="vazio w" id="vazio" hidden>Nenhuma habilidade encontrada. Tente uma palavra como “porcentagem”, “escala” ou “H16”.</p>
+<p class="vazio w" id="vazio" hidden>Nada encontrado. Tente “porcentagem”, “H16” ou “competência 3”.</p>
 <footer><div class="w"><p><b>Mar de Exatas</b>, com Laerte Marinho. Material organizado pela Matriz de Referência do ENEM.</p></div></footer>
 </main>
 <main id="ficha" hidden>
@@ -82,9 +80,15 @@ const pronto=h=>CAMPOS.some(([k])=>h[k]),acha=id=>H.find(h=>h.id===id);
 const onda=n=>{let p='';for(let x=0;x<=1000;x+=20)p+=`L${x} ${(46+34*Math.sin(x/1000*Math.PI*2*(1.2+n%3*.3)+n*1.7)).toFixed(1)}`;return`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100${p}L1000 100Z"/></svg>`};
 const cor=(e,c)=>{e.style.setProperty('--f',COR[c.i][0]);e.style.setProperty('--t',COR[c.i][1])};
 
+// busca: "h16", "habilidade 16", "s2", "competência 3", "c3" ou qualquer palavra
+const casa=(h,c,q,t)=>{let m;
+  if(m=q.match(/^(?:h|habilidade) ?0?(\d+)$/))return h.id==='h'+m[1];
+  if(m=q.match(/^(?:s|simulado(?: completo)?) ?0?(\d+)$/))return h.id==='s'+m[1];
+  if(m=q.match(/^(?:c|competencia) ?0?(\d)$/))return !c.geral&&c.i+1==m[1];
+  const x=t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome);return q.split(/\s+/).every(p=>x.includes(p))};
 const lista=()=>{
   const t=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=t($('busca').value.trim());
-  $('mar').innerHTML=D.map(c=>{const its=c.itens.filter(h=>!q||(/^[hs]\d+$/.test(q)?h.id===q:t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome).includes(q)));
+  $('mar').innerHTML=D.map(c=>{const its=c.itens.filter(h=>!q||(casa(h,c,q,t)));
     return its.length?`<section class="faixa" style="--f:${COR[c.i][0]};--t:${COR[c.i][1]}">${onda(c.i)}<div class="w"><div><p class="c">${c.geral?'Depois das 7 competências':'Competência '+(c.i+1)}</p><h2>${c.nome}</h2><p class="d">${c.desc}</p></div><ul class="habs">${its.map(h=>`<li><a href="#${h.id}" class="${pronto(h)?'ok':''}"><b>${h.cod}</b><span>${h.nome}</span><small>${pronto(h)?'Disponível':'Em breve'}</small></a></li>`).join('')}</ul></div></section>`:''}).join('');
   $('vazio').hidden=!!$('mar').innerHTML;$('mar').hidden=!$('mar').innerHTML;
 };
@@ -92,8 +96,6 @@ $('busca').oninput=lista;lista();
 const hs=D.flatMap(c=>c.habilidades),np=hs.filter(pronto).length;$('conta').textContent=np===hs.length?`${np} habilidades completas, ${D.length-1} simulados de competência e ${totSim} ${totSim===1?'simulado completo':'simulados completos'}.`:`${np} de ${hs.length} habilidades ${np===1?'disponível':'disponíveis'}. Novos materiais entram aqui conforme ficam prontos.`;
 
 $('prontas').innerHTML=H.filter(pronto).map(h=>`<article class="pronta"><b>${h.cod}</b><div><h2>${h===h.c.simulado?'Simulado: '+h.c.nome:h.nome}</h2><p>${h.desc}</p></div><div class="acoes">${CAMPOS.filter(([k,,,b])=>h[k]&&b).map(([k,n],i)=>`<a class="bt${i?' v':''}" href="#${h.id}-${k}">${n}</a>`).join('')}<a class="bt v" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></article>`).join('');
-$('escolhas').innerHTML=H.filter(h=>h.cartao).map(h=>`<a class="bt" href="#${h.id}-corrigir">${h.cod}</a>`).join('');
-$('corrigir').onclick=()=>{const e=$('escolha');e.hidden=!e.hidden;$('corrigir').setAttribute('aria-expanded',!e.hidden)};
 $('busca').addEventListener('input',()=>$('prontas').hidden=!!$('busca').value.trim());
 
 const ficha=h=>{
@@ -114,12 +116,11 @@ const leitor=(h,k)=>{
 };
 const rota=()=>{
   const s=location.hash.slice(1),[id,k]=s.split('-'),h=acha(id);let v='inicio';
-  if(h){v=k&&h[k==='corrigir'?'cartao':k]?'leitor':'ficha';if(v==='leitor')leitor(h,k);else ficha(h);try{if(pronto(h))localStorage.setItem('mar:ultimo',s)}catch(e){}}
+  if(h){v=k&&h[k==='corrigir'?'cartao':k]?'leitor':'ficha';if(v==='leitor')leitor(h,k);else ficha(h);}
   if(v!=='leitor'){aberto='';$('palco').replaceChildren()}
   for(const i of['inicio','ficha','leitor'])$(i).hidden=i!==v;document.title=h?`${h.cod} | Mar de Exatas`:'Mar de Exatas';
-  if(v!=='leitor')scrollTo({top:0,behavior:'instant'});if(v==='inicio')retoma();
+  if(v!=='leitor')scrollTo({top:0,behavior:'instant'});
 };
-const retoma=()=>{let u='';try{u=localStorage.getItem('mar:ultimo')||''}catch(e){}const h=acha(u.split('-')[0]);if(h){$('continuar').href='#'+u;$('continuar').textContent=`Continuar na ${h.cod}`}};
 addEventListener('hashchange',rota);rota();
 
 // Baixar: dentro do Claude usa o recurso de download da página; em um site comum, o link normal
