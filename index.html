@@ -16,7 +16,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 <main id="inicio">
 <style>
 .ceu{color:#fff;padding-block:clamp(44px,9vh,96px) 40px}.ceu h1{font-size:clamp(56px,11vw,128px);font-weight:800;line-height:.94}.ceu .sub{font-size:clamp(19px,2.3vw,25px);color:var(--lilas);max-width:30em;margin:20px 0 30px}
-.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.busca{flex:1 1 100%;max-width:560px;text-overflow:ellipsis;min-height:52px;border:0;border-radius:99px;padding:0 24px;background:#fff;color:var(--noite)}.busca::placeholder{color:#565A7C}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.busca{flex:1 1 100%;max-width:560px;text-overflow:ellipsis;min-height:52px;border:0;border-radius:99px;padding:0 24px;background:#fff;color:var(--noite)}.busca::placeholder{color:#565A7C}@media(max-width:440px){.busca{padding:0 18px}.busca::placeholder{font-size:min(16px,4.3vw)}}
 .conta{margin-top:26px;color:var(--lilas);font-weight:700}
 .prontas{margin-top:34px;display:grid;gap:14px}.pronta{background:#fff;color:var(--noite);border-radius:24px;padding:22px clamp(18px,3vw,30px);display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:center}.pronta>b{font:800 clamp(44px,6vw,68px)/1 Sora,Arial;color:var(--roxo)}.pronta h2{font-size:clamp(21px,2.4vw,27px)}.pronta .acoes{grid-column:1/-1;gap:9px;margin-top:10px}.pronta .bt.v{color:var(--roxo)}
 @media(max-width:600px){.pronta .bt{flex:1 1 44%;padding-inline:12px}}
@@ -29,7 +29,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 @media(max-width:760px){.faixa .w{grid-template-columns:1fr}.habs a{padding-inline:14px;grid-template-columns:2.7em 1fr auto}}
 </style>
 <header class="ceu w"><h1>Mar de<br>Exatas</h1><p class="sub">Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho.</p>
-<div class="acoes"><input class="busca" id="busca" type="search" placeholder="Buscar habilidade, palavra ou competência" aria-label="Buscar habilidade, palavra ou competência"></div>
+<div class="acoes"><input class="busca" id="busca" type="search" placeholder="Habilidade, palavra ou competência" aria-label="Buscar por habilidade, palavra ou competência"></div>
 <p class="conta" id="conta" role="status"></p><div class="prontas" id="prontas"></div></header>
 <div id="mar" style="padding-top:clamp(34px,6vw,84px)"></div>
 <p class="vazio w" id="vazio" hidden>Nada encontrado. Tente “porcentagem”, “H16” ou “competência 3”.</p>
