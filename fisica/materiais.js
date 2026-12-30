@@ -1,0 +1,316 @@
+window.FISICA=[
+ {
+  "nome": "Medidas e movimento",
+  "desc": "Medir, ler gráficos e descrever movimentos.",
+  "mods": [
+   1,
+   3
+  ],
+  "itens": [
+   {
+    "id": "f1",
+    "cod": "M1",
+    "nome": "Grandezas, gráficos e vetores",
+    "desc": "Medir, converter unidades, estimar, ler gráficos e somar vetores.",
+    "temas": "unidade medida prefixo notação científica ordem de grandeza algarismos significativos vetor gráfico densidade escala",
+    "material": {
+     "pdf": "fisica/m01/mar-de-exatas-fisica-M01.pdf",
+     "web": "fisica/m01/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m01/simulado-fisica-M01-caderno-do-aluno.pdf",
+     "web": "fisica/m01/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m01/cartao-resposta-simulado-fisica-M01.pdf",
+     "img": "fisica/m01/cartao.png",
+     "ler": "fisica/m01/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m01/gabarito-simulado-fisica-M01.pdf",
+     "web": "fisica/m01/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m01/resolucao-simulado-fisica-M01.pdf",
+     "web": "fisica/m01/resolucao.html"
+    }
+   },
+   {
+    "id": "f2",
+    "cod": "M2",
+    "nome": "Cinemática",
+    "desc": "Descrever e prever movimentos: velocidade, aceleração, queda e gráficos.",
+    "temas": "velocidade média movimento uniforme MU MUV aceleração freada queda livre gráfico velocidade relativa",
+    "material": {
+     "pdf": "fisica/m02/mar-de-exatas-fisica-M02.pdf",
+     "web": "fisica/m02/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m02/simulado-fisica-M02-caderno-do-aluno.pdf",
+     "web": "fisica/m02/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m02/cartao-resposta-simulado-fisica-M02.pdf",
+     "img": "fisica/m02/cartao.png",
+     "ler": "fisica/m02/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m02/gabarito-simulado-fisica-M02.pdf",
+     "web": "fisica/m02/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m02/resolucao-simulado-fisica-M02.pdf",
+     "web": "fisica/m02/resolucao.html"
+    }
+   },
+   {
+    "id": "f3",
+    "cod": "M3",
+    "nome": "Lançamentos e movimento circular",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Forças e equilíbrio",
+  "desc": "O que muda, freia ou mantém o movimento, e por que as coisas ficam paradas.",
+  "mods": [
+   4,
+   8
+  ],
+  "itens": [
+   {
+    "id": "f4",
+    "cod": "M4",
+    "nome": "Leis de Newton",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f5",
+    "cod": "M5",
+    "nome": "Atrito e força centrípeta",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f6",
+    "cod": "M6",
+    "nome": "Impulso e quantidade de movimento",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f7",
+    "cod": "M7",
+    "nome": "Torque e equilíbrio",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f8",
+    "cod": "M8",
+    "nome": "Hidrostática",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Energia e gravitação",
+  "desc": "Energia que se transforma e a força que organiza o céu.",
+  "mods": [
+   9,
+   10
+  ],
+  "itens": [
+   {
+    "id": "f9",
+    "cod": "M9",
+    "nome": "Trabalho, potência e energia",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f10",
+    "cod": "M10",
+    "nome": "Gravitação",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Eletricidade e magnetismo",
+  "desc": "Cargas, circuitos, conta de luz, ímãs e geradores.",
+  "mods": [
+   11,
+   13
+  ],
+  "itens": [
+   {
+    "id": "f11",
+    "cod": "M11",
+    "nome": "Eletrostática",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f12",
+    "cod": "M12",
+    "nome": "Eletrodinâmica",
+    "desc": "Corrente, tensão, resistência, potência, conta de luz e circuitos.",
+    "temas": "corrente tensão resistência ohm potência energia kWh circuito série paralelo gerador disjuntor choque chuveiro",
+    "material": {
+     "pdf": "fisica/m12/mar-de-exatas-fisica-M12.pdf",
+     "web": "fisica/m12/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m12/simulado-fisica-M12-caderno-do-aluno.pdf",
+     "web": "fisica/m12/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m12/cartao-resposta-simulado-fisica-M12.pdf",
+     "img": "fisica/m12/cartao.png",
+     "ler": "fisica/m12/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m12/gabarito-simulado-fisica-M12.pdf",
+     "web": "fisica/m12/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m12/resolucao-simulado-fisica-M12.pdf",
+     "web": "fisica/m12/resolucao.html"
+    }
+   },
+   {
+    "id": "f13",
+    "cod": "M13",
+    "nome": "Magnetismo e indução",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Luz e visão",
+  "desc": "Espelhos, lentes, cores e o olho humano.",
+  "mods": [
+   14,
+   15
+  ],
+  "itens": [
+   {
+    "id": "f14",
+    "cod": "M14",
+    "nome": "Reflexão e espelhos",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f15",
+    "cod": "M15",
+    "nome": "Refração, lentes e visão",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Ondas, som e radiação",
+  "desc": "O que oscila, o que se ouve e o que não se vê.",
+  "mods": [
+   16,
+   18
+  ],
+  "itens": [
+   {
+    "id": "f16",
+    "cod": "M16",
+    "nome": "Ondas",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f17",
+    "cod": "M17",
+    "nome": "Som",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f18",
+    "cod": "M18",
+    "nome": "Radiação e matéria",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ },
+ {
+  "nome": "Calor e gases",
+  "desc": "Temperatura, mudanças de estado e máquinas térmicas.",
+  "mods": [
+   19,
+   20
+  ],
+  "itens": [
+   {
+    "id": "f19",
+    "cod": "M19",
+    "nome": "Calor e mudanças de estado",
+    "desc": "Em produção.",
+    "breve": true
+   },
+   {
+    "id": "f20",
+    "cod": "M20",
+    "nome": "Gases e termodinâmica",
+    "desc": "Em produção.",
+    "breve": true
+   }
+  ]
+ }
+];
+window.ASSUNTOS_FISICA={
+ "f1": [
+  "Trinta e dois o quê?",
+  "Da formiga à cidade",
+  "Quando a unidade tem expoente",
+  "Muitos zeros",
+  "Mais ou menos quanto?",
+  "Todo instrumento tem um limite",
+  "A fórmula que se confere sozinha",
+  "A linha que prevê o futuro",
+  "Quando o número não basta",
+  "Três mais quatro dá cinco?",
+  "A mala e a força pela metade"
+ ],
+ "f2": [
+  "Quem está se movendo?",
+  "Como o aplicativo sabe a hora da chegada?",
+  "Como o asfalto mede a velocidade?",
+  "E quando o ritmo não muda?",
+  "Em quanto tempo nos encontramos?",
+  "O barco que não chega em frente",
+  "O que é acelerar?",
+  "Por que não para na hora?",
+  "Dava tempo de pegar o celular?",
+  "A corrida contada por um gráfico"
+ ],
+ "f12": [
+  "O que passa pelo fio?",
+  "Quem empurra a corrente?",
+  "Por que uns aparelhos deixam passar mais?",
+  "O que torna um fio mais difícil?",
+  "O que quer dizer 5 500 W?",
+  "Quem pesou na conta de luz?",
+  "Por que o pisca-pisca inteiro apaga?",
+  "Por que a casa não apaga também?",
+  "O que entra tem de sair",
+  "A pilha “fraca” que ainda serve",
+  "Como medir sem atrapalhar",
+  "Por que o disjuntor caiu?"
+ ]
+};

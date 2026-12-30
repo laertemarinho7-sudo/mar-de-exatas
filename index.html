@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mar de Exatas</title>
-<meta name="description" content="Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho: material, simulado, cartão-resposta com correção pela câmera, gabarito e resolução.">
+<meta name="description" content="Matemática e Física para o ENEM, com Laerte Marinho: material, simulado, cartão-resposta com correção pela câmera, gabarito e resolução.">
 <style>
 @font-face{font-family:Sora;font-weight:600 700;font-display:swap;src:url(f/sora-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:Sora;font-weight:800;font-display:swap;src:url(f/sora-latin-800-normal.woff2) format("woff2")}
@@ -24,7 +24,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 .busca{width:100%;max-width:540px;min-height:50px;border:0;border-radius:99px;padding:0 24px;background:#fff;color:var(--noite)}.busca::placeholder{color:#565A7C}
 .apo{display:grid;grid-template-columns:92px 1fr;gap:20px;align-items:center;background:#171D4D;border-radius:18px;padding:16px 20px 16px 16px}.apo img{width:92px;border-radius:6px;display:block}.apo h2{font-size:20px}.apo p{color:var(--lilas);margin:5px 0 12px;font-size:15px;line-height:1.4}
 .vols{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vols .bt{padding:8px 10px}.esc{padding-block:14px 44px}.tit{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;margin-bottom:14px}.tit h2{font-size:24px;color:var(--noite)}.tit p{color:var(--sua)}
-.comps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.disc{display:flex;gap:8px;margin:0 0 18px;max-width:540px}.disc button{flex:1;min-height:54px;border-radius:16px;border:2px solid var(--lilas);background:transparent;color:#fff;font:700 18px Sora,Arial;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}.disc button:hover{background:#ffffff1f}.disc [aria-pressed=true]{background:var(--lilas);color:var(--noite)}.disc svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.selo{display:inline-block;align-self:start;justify-self:start;background:var(--claro);color:#4B27C4;border-radius:99px;padding:3px 12px;font:700 13.5px/1.4 "DM Sans",Arial;font-style:normal;margin-top:10px}.selo.fis{background:#DCE6FF;color:#1B2F8F}.topo .selo{margin:0 0 8px;background:var(--t);color:var(--f)}
+.cards .breve>div{height:100%;display:flex;flex-direction:column;border:2px dashed #6E76B8;border-radius:16px;padding:13px 14px 12px;color:var(--lilas)}.cards .breve b,.cards .breve strong,.cards .breve span{color:var(--lilas)}
+.comps{display:grid;grid-template-columns:repeat(var(--k,8),minmax(0,1fr));gap:10px}
 .comp{appearance:none;border:0;cursor:pointer;text-align:left;background:var(--f);color:var(--t);border-radius:16px;padding:12px 13px 13px;min-height:150px;display:flex;flex-direction:column;position:relative}
 .comp svg{width:54px;height:54px;margin-bottom:auto;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.comp small{font-size:13.5px;margin-top:10px}.comp b{font:700 15.5px/1.22 Sora,Arial}
 .comp:hover svg{transform:translateY(-3px)}.comp svg{transition:transform .18s}
@@ -37,15 +40,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 .vazio{font-size:18px}footer{background:var(--preto);color:var(--lilas);padding:24px 0 30px}
 @media(max-width:1180px){.comps{grid-template-columns:repeat(4,minmax(0,1fr))}.comp{min-height:112px;display:grid;grid-template-columns:1fr auto;align-content:space-between}.comp svg{grid-area:1/2/3/3;width:46px;height:46px;margin:0}.comp small{margin:0}.comp b{align-self:end}.comp[aria-selected=true]:after{display:none}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:860px){.ceu .w{grid-template-columns:1fr}.apo{max-width:540px}.comps{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.ceu{padding-top:22px}.apo{grid-template-columns:78px 1fr;gap:14px;padding:12px}.apo img{width:78px}.comp{min-height:98px;padding:11px 12px;border-radius:14px}.comp svg{width:34px;height:34px}.comp b{font-size:14.5px;grid-column:1/-1}.comp svg{grid-area:1/2}.comps{gap:9px}.pain{margin-inline:-6px;padding:18px 14px;border-radius:18px}.cards{gap:9px}.cards:not(.curtos){grid-template-columns:1fr}.cards:not(.curtos) a{display:grid;grid-template-columns:58px 1fr;gap:0 10px}.cards:not(.curtos) b{grid-row:1/4;font-size:25px;padding-top:2px}.cards:not(.curtos) strong{margin:0 0 3px}.cards:not(.curtos) em{margin-top:5px}.curtos a{padding:12px 14px}.curtos b{font-size:24px}.curtos strong{margin:6px 0 0}.curtos span,.curtos em{display:none}}
+@media(max-width:480px){.ceu{padding-top:22px}.apo{grid-template-columns:78px 1fr;gap:14px;padding:12px}.apo img{width:78px}.comp{min-height:98px;padding:11px 12px;border-radius:14px}.comp svg{width:34px;height:34px}.comp b{font-size:14.5px;grid-column:1/-1}.comp svg{grid-area:1/2}.comps{gap:9px}.pain{margin-inline:-6px;padding:18px 14px;border-radius:18px}.cards{gap:9px}.cards:not(.curtos){grid-template-columns:1fr}.cards:not(.curtos) a,.cards .breve>div{display:grid;grid-template-columns:58px 1fr;gap:0 10px}.cards:not(.curtos) .selo{grid-column:2;margin:6px 0 0}.cards:not(.curtos) b{grid-row:1/4;font-size:25px;padding-top:2px}.cards:not(.curtos) strong{margin:0 0 3px}.cards:not(.curtos) em{margin-top:5px}.curtos a{padding:12px 14px}.curtos b{font-size:24px}.curtos strong{margin:6px 0 0}.curtos span,.curtos em{display:none}}
 </style>
-<header class="ceu"><div class="w"><div><h1>Mar de Exatas</h1><p class="sub">Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho.</p>
-<input class="busca" id="busca" type="search" placeholder="Buscar assunto, habilidade ou simulado" aria-label="Buscar assunto, habilidade ou simulado"></div>
-<section class="apo"><img src="apostila/capa.jpg" alt="Capa da apostila Mar de Exatas" width="104" height="147"><div><h2>Baixe tudo em PDF</h2><p>Quatro volumes completos, com sumário clicável.</p><div class="vols"><button class="bt" data-pdf="apostila/Apostila_Mar_de_Exatas_ENEM_H1_a_H30.pdf" aria-label="Baixar Apostila em PDF">Apostila</button><button class="bt" data-pdf="apostila/Simulados_Mar_de_Exatas_ENEM.pdf" aria-label="Baixar Simulados em PDF">Simulados</button><button class="bt" data-pdf="apostila/Resolucoes_Mar_de_Exatas_ENEM.pdf" aria-label="Baixar Resoluções em PDF">Resoluções</button><button class="bt" data-pdf="apostila/Gabaritos_Mar_de_Exatas_ENEM.pdf" aria-label="Baixar Gabaritos em PDF">Gabaritos</button></div></div></section></div>
+<header class="ceu"><div class="w"><div><h1>Mar de Exatas</h1><p class="sub" id="sub"></p>
+<div class="disc" id="disc" role="group" aria-label="Escolha a disciplina"><button data-d="mat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M4 20V5l15 15M8 20v-3"/></svg>Matemática</button><button data-d="fis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>Física</button></div>
+<input class="busca" id="busca" type="search" placeholder="Buscar assunto nas duas disciplinas" aria-label="Buscar assunto, habilidade, módulo ou simulado"></div>
+<section class="apo" id="apo"></section></div>
 <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#4B27C4" d="M0 40C160 -10 300 90 500 48S840 0 1000 46V100H0Z"/><path fill="#6D3BF5" d="M0 62C180 30 330 100 520 66S850 34 1000 68V100H0Z"/><path fill="#F0EDFF" d="M0 84C200 60 350 112 540 84S860 66 1000 88V100H0Z"/></svg></header>
-<div class="w esc"><div id="escolha"><div class="tit"><h2>Escolha uma competência</h2><p>As habilidades aparecem logo abaixo.</p></div><div class="comps" id="comps" role="tablist" aria-label="Competências e simulados"></div></div>
+<div class="w esc"><div id="escolha"><div class="tit"><h2 id="et"></h2><p id="es"></p></div><div class="comps" id="comps" role="tablist" aria-label="Competências e simulados"></div></div>
 <section class="pain" id="pain" role="tabpanel" aria-live="polite"></section></div>
-<footer><div class="w"><p><b>Mar de Exatas</b>, com Laerte Marinho. Material organizado pela Matriz de Referência do ENEM.</p></div></footer>
+<footer><div class="w"><p><b>Mar de Exatas</b>, com Laerte Marinho. Matemática e Física organizadas pela Matriz de Referência do ENEM.</p></div></footer>
 </main>
 <main id="ficha" hidden>
 <style>
@@ -58,7 +62,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 .viz{display:flex;justify-content:space-between;gap:12px;padding:14px 0 34px;flex-wrap:wrap}.viz a{font-weight:700;min-height:44px;display:inline-flex;align-items:center;color:#4B27C4}
 @media(max-width:1020px){.mats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.mats{grid-template-columns:1fr;gap:10px;padding-top:16px}.cab{gap:6px 16px}.irmas a{min-width:44px;padding:0 8px}.mat{padding:15px}.mat .acoes{margin-top:12px;grid-template-columns:1fr 1fr}.mat .bt{padding:8px 10px;line-height:1.25;font-size:15.5px}}
 </style>
-<div class="topo" id="topo"><div class="w"><div class="trilha"><div class="ida"><button class="bt vol" data-voltar><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>Voltar</button><a class="volta" href="#inicio" id="fc"></a></div><nav class="irmas" id="irmas" aria-label="Nesta competência"></nav></div><div class="cab"><div class="n" id="fn"></div><div><h1 id="ft"></h1><p id="fd"></p></div></div></div></div>
+<div class="topo" id="topo"><div class="w"><div class="trilha"><div class="ida"><button class="bt vol" data-voltar><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>Voltar</button><a class="volta" href="#inicio" id="fc"></a></div><nav class="irmas" id="irmas" aria-label="Nesta competência"></nav></div><div class="cab"><div class="n" id="fn"></div><div><span class="selo" id="fs"></span><h1 id="ft"></h1><p id="fd"></p></div></div></div></div>
 <div class="w"><ol class="mats" id="mats"></ol><section class="sobre" id="sobre"></section><nav class="viz" id="viz" aria-label="Anterior e próxima"></nav></div>
 </main>
 <main id="leitor" hidden>
@@ -75,32 +79,41 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}h1,h2,p,span,a,button,s
 <p id="aviso" role="status" hidden></p>
 <script src="materiais.js"></script>
 <script src="assuntos.js"></script>
+<script src="fisica/materiais.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),D=window.MATERIAIS,H=[];
+const $=i=>document.getElementById(i),D=window.MATERIAIS,H=[];Object.assign(window.ASSUNTOS,window.ASSUNTOS_FISICA);
 // No site em arquivo único, os materiais vêm embutidos em window.ARQUIVOS; no portal, são arquivos ao lado da página
 const emb=p=>window.ARQUIVOS?.[p.split('#')[0]],url=p=>{const a=emb(p);return a?`data:${a.tipo};base64,${a.b64}`:p};
 const arquivo=async p=>{const a=emb(p);if(a)return new Blob([Uint8Array.from(atob(a.b64),c=>c.charCodeAt(0))],{type:a.tipo});const q=await fetch(p);if(!q.ok)throw 0;return q.blob()};
 const CAMPOS=[
- ['material','Material da habilidade','Teoria, exemplos, atividades e 20 questões com resolução.','Estudar'],
- ['simulado','Simulado','45 questões só desta habilidade, com tempo e correção no fim.','Fazer simulado'],
+ ['material','Material','Teoria, exemplos, atividades e 20 questões com resolução.','Estudar'],
+ ['simulado','Simulado','Questões com tempo e correção no fim.','Fazer simulado'],
  ['cartao','Cartão-resposta','Imprima, pinte e corrija pela câmera do celular.','Ver cartão'],
  ['gabarito','Gabarito','Respostas do simulado e o que rever em cada conteúdo.','Ver gabarito'],
- ['resolucao','Resolução','As 45 questões passo a passo, com o erro de cada alternativa.','Ver resolução']];
+ ['resolucao','Resolução','As questões passo a passo, com o erro de cada alternativa.','Ver resolução']];
 const COR=[['#CFC3FF','#0B1033'],['#B3A0FF','#0B1033'],['#6D3BF5','#fff'],['#4B27C4','#fff'],['#2F5BFF','#fff'],['#1B2F8F','#fff'],['#090A14','#fff'],['#F0EDFF','#0B1033']];
 D.push({nome:'Simulados completos',desc:'45 questões de todas as competências, misturadas como na prova, com capa, cartão-resposta e folha de rascunho.',geral:true,habilidades:[],itens:window.COMPLETOS||[]});
-D.forEach((c,i)=>{c.i=i;c.itens=c.itens||[...c.habilidades,c.simulado];c.itens.forEach(h=>{h.c=c;H.push(h)})});
-const GERAL=D[D.length-1],ehSim=h=>h.c.geral||h===h.c.simulado,totSim=GERAL.itens.filter(h=>h.simulado).length;
+const GERAL=D[D.length-1],NMAT=D.length;D.push(...window.FISICA.map(c=>({...c,fis:true,habilidades:[]})));
+// disciplinas: o que muda no texto e nos volumes em PDF
+const vol=(p,...L)=>L.map(([t,a])=>[t,p+a+'.pdf']);
+const DISC={mat:{nome:'Matemática',sub:'Matemática para o ENEM, habilidade por habilidade, com Laerte Marinho.',et:'Escolha uma competência',es:'As habilidades aparecem logo abaixo.',capa:'apostila/capa.jpg',ap:'Quatro volumes completos, com sumário clicável.',vols:vol('apostila/',['Apostila','Apostila_Mar_de_Exatas_ENEM_H1_a_H30'],['Simulados','Simulados_Mar_de_Exatas_ENEM'],['Resoluções','Resolucoes_Mar_de_Exatas_ENEM'],['Gabaritos','Gabaritos_Mar_de_Exatas_ENEM'])},
+ fis:{nome:'Física',sub:'Física para o ENEM, da cena do dia a dia à fórmula, com Laerte Marinho.',et:'Escolha um assunto',es:'Os módulos aparecem logo abaixo.',capa:'fisica/apostila/capa.jpg',ap:'',vols:vol('fisica/apostila/',['Apostila','Apostila_Mar_de_Exatas_Fisica'],['Simulados','Simulados_Mar_de_Exatas_Fisica'],['Resoluções','Resolucoes_Mar_de_Exatas_Fisica'],['Gabaritos','Gabaritos_Mar_de_Exatas_Fisica'])}};
+const dd=c=>c.fis?'fis':'mat';
+D.forEach((c,i)=>{c.i=i;c.k=c.fis?i-NMAT:i;c.itens=c.itens||[...c.habilidades,c.simulado];c.itens.forEach(h=>{h.c=c;h.nq=c.fis?20:45;if(!h.breve)H.push(h)})});
+{const n=H.filter(h=>h.c.fis).length;DISC.fis.ap=`Quatro volumes com os ${n} módulos prontos. Crescem a cada módulo novo.`}
+const ehSim=h=>h.c.geral||h===h.c.simulado,totSim=GERAL.itens.filter(h=>h.simulado).length;
 const pronto=h=>CAMPOS.some(([k])=>h[k]),acha=id=>H.find(h=>h.id===id);
 const onda=n=>{let p='';for(let x=0;x<=1000;x+=20)p+=`L${x} ${(46+34*Math.sin(x/1000*Math.PI*2*(1.2+n%3*.3)+n*1.7)).toFixed(1)}`;return`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100${p}L1000 100Z"/></svg>`};
-const cor=(e,c)=>{e.style.setProperty('--f',COR[c.i][0]);e.style.setProperty('--t',COR[c.i][1])};
+const cor=(e,c)=>{e.style.setProperty('--f',COR[c.k][0]);e.style.setProperty('--t',COR[c.k][1])};
 
 // busca: "h16", "habilidade 16", "s2", "competência 3", "c3" ou qualquer palavra
 const casa=(h,c,q,t)=>{let m;
   if(m=q.match(/^(?:h|habilidade) ?0?(\d+)$/))return h.id==='h'+m[1];
   if(m=q.match(/^(?:s|simulado(?: completo)?) ?0?(\d+)$/))return h.id==='s'+m[1];
-  if(m=q.match(/^(?:c|competencia) ?0?(\d)$/))return !c.geral&&c.i+1==m[1];
-  const x=t(h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome);return q.split(/\s+/).every(p=>x.includes(p))};
+  if(m=q.match(/^(?:m|modulo) ?0?(\d+)$/))return h.id==='f'+m[1];
+  if(m=q.match(/^(?:c|competencia) ?0?(\d)$/))return !c.fis&&!c.geral&&c.i+1==m[1];
+  const x=t(DISC[dd(c)].nome+' '+h.cod+' '+h.nome+' '+h.desc+' '+(h.temas||'')+' '+c.nome);return q.split(/\s+/).every(p=>x.includes(p))};
 // desenho de cada competência (traço simples, na cor do cartão)
 const ARTE=['<path d="M4 44h52M10 38v12M22 38v12M34 38v12M46 38v12"/><path d="M12 24l5-5v14M27 21q7-5 8 1c0 4-8 6-9 11h10M44 19h9l-6 6q8 0 6 6-3 4-9 1"/>',
 '<path d="M30 6l22 12v24L30 54 8 42V18z"/><path d="M8 18l22 12 22-12M30 30v24"/>',
@@ -110,53 +123,67 @@ const ARTE=['<path d="M4 44h52M10 38v12M22 38v12M34 38v12M46 38v12"/><path d="M1
 '<path d="M7 53h48"/><path d="M12 53V34h8v19M26 53V20h8v33M40 53V9h8v44"/>',
 '<rect x="8" y="8" width="44" height="44" rx="10"/><path d="M20 20h.1M40 20h.1M30 30h.1M20 40h.1M40 40h.1" stroke-width="7"/>',
 '<path d="M14 5h32a3 3 0 0 1 3 3v44a3 3 0 0 1-3 3H14a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M19 18l3 3 6-6M35 19h7M19 32l3 3 6-6M35 33h7M20 46h22"/>'];
+const ARTEF=['<path d="M6 40h48v12H6zM14 40v5M22 40v7M30 40v5M38 40v7M46 40v5"/><path d="M8 28q18-26 40-10"/><path d="M40 12l9 6-9 7"/>',
+'<rect x="22" y="28" width="22" height="22" rx="2"/><path d="M4 50h52M4 39h14M12 33l6 6-6 6M33 28V8M27 14l6-6 6 6"/>',
+'<circle cx="30" cy="30" r="10"/><ellipse cx="30" cy="30" rx="26" ry="11" transform="rotate(-24 30 30)"/><path d="M53 18h.1" stroke-width="8"/>',
+'<path d="M33 4L13 34h14l-4 22 24-32H32z"/>',
+'<path d="M4 30q26-28 52 0-26 28-52 0z"/><circle cx="30" cy="30" r="8"/>',
+'<path d="M4 30q6.500-26 13 0t13 0 13 0 13 0"/><path d="M4 50h52" stroke-dasharray="1 6"/>',
+'<path d="M24 34V11a6 6 0 0 1 12 0v23a12 12 0 1 1-12 0z"/><path d="M30 22v22M44 12h8M44 20h8M44 28h8"/>'];
 let atual=0,ondeEstava=0;
 const semAcento=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const cartao=h=>`<li class="${h===h.c.simulado?'sim':''}"><a href="#${h.id}"><b>${h.cod}</b><strong>${h===h.c.simulado?'Simulado da competência':h.nome}</strong><span>${h.c.geral?'45 questões no formato da prova.':h.desc}</span><em>${ehSim(h)?'Abrir simulado':'Abrir habilidade'}</em></a></li>`;
-const painel=(tit,sub,its)=>{const n=its.length,m=n>6?5:Math.max(n,3);$('pain').innerHTML=`<header><h2>${tit}</h2><p>${sub}</p></header>${n?`<ul class="cards${its.every(h=>h.c.geral)?' curtos':''}" style="--n:${m}">${its.map(cartao).join('')}</ul>`:'<p class="vazio">Nada encontrado. Tente “porcentagem”, “H16” ou “simulado 3”.</p>'}`};
-$('comps').innerHTML=D.map(c=>`<button class="comp" role="tab" id="t${c.i}" aria-controls="pain" style="--f:${c.geral?'#fff':COR[c.i][0]};--t:${COR[c.i][1]}"><svg viewBox="0 0 60 60" aria-hidden="true">${ARTE[c.i]}</svg><small>${c.geral?'10 provas':'Competência '+(c.i+1)}</small><b>${c.nome}</b></button>`).join('');
-const mostra=i=>{atual=i;const c=D[i];document.querySelectorAll('.comp').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
-  $('pain').setAttribute('aria-labelledby','t'+i);painel(c.geral?c.nome:`Competência ${i+1}: ${c.nome}`,c.desc,c.itens)};
+const selo=h=>`<i class="selo ${h.c.fis?'fis':''}">${DISC[dd(h.c)].nome}</i>`;
+const cartao=(h,mostraSelo)=>h.breve?`<li class="breve"><div><b>${h.cod}</b><strong>${h.nome}</strong><span>Em breve</span></div></li>`:`<li class="${h===h.c.simulado?'sim':''}"><a href="#${h.id}"><b>${h.cod}</b><strong>${h===h.c.simulado?'Simulado da competência':h.nome}</strong><span>${h.c.geral?'45 questões no formato da prova.':h.desc}</span>${mostraSelo?selo(h):''}<em>${h.c.fis?'Abrir módulo':ehSim(h)?'Abrir simulado':'Abrir habilidade'}</em></a></li>`;
+const painel=(tit,sub,its,comSelo)=>{const n=its.length,m=n>6?5:Math.max(n,3);$('pain').innerHTML=`<header><h2>${tit}</h2><p>${sub}</p></header>${n?`<ul class="cards${!comSelo&&its.every(h=>h.c.geral)?' curtos':''}" style="--n:${m}">${its.map(h=>cartao(h,comSelo)).join('')}</ul>`:'<p class="vazio">Nada encontrado. Tente “porcentagem”, “circuito”, “H16” ou “módulo 2”.</p>'}`};
+const doGrupo=()=>D.filter(c=>dd(c)===disc);let disc='';
+const troca=d=>{if(d===disc)return;disc=d;const x=DISC[d],L=doGrupo();$('sub').textContent=x.sub;$('et').textContent=x.et;$('es').textContent=x.es;
+  document.querySelectorAll('#disc button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===d));
+  $('apo').innerHTML=`<img src="${url(x.capa)}" alt="Capa da apostila de ${x.nome}" width="104" height="147"><div><h2>${x.nome} em PDF</h2><p>${x.ap}</p><div class="vols">${x.vols.map(([t,p])=>`<button class="bt" data-pdf="${p}" aria-label="Baixar ${t} de ${x.nome} em PDF">${t}</button>`).join('')}</div></div>`;
+  $('comps').style.setProperty('--k',L.length);
+  $('comps').innerHTML=L.map(c=>`<button class="comp" role="tab" id="t${c.i}" aria-controls="pain" style="--f:${c.geral?'#fff':COR[c.k][0]};--t:${COR[c.k][1]}"><svg viewBox="0 0 60 60" aria-hidden="true">${(c.fis?ARTEF:ARTE)[c.k]}</svg><small>${c.geral?'10 provas':c.fis?`Módulos ${c.mods[0]} ${c.mods[1]-c.mods[0]>1?'a':'e'} ${c.mods[1]}`:'Competência '+(c.i+1)}</small><b>${c.nome}</b></button>`).join('')};
+$('disc').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('busca').value='';ondeEstava=scrollY;const v=b.dataset.d==='fis'?'fisica':'matematica';if(location.hash.slice(1)===v){busca()}else location.hash=v};
+const mostra=i=>{atual=i;const c=D[i];troca(dd(c));document.querySelectorAll('.comp').forEach(b=>{const s=b.id==='t'+i;b.setAttribute('aria-selected',s);b.tabIndex=s?0:-1});
+  $('pain').setAttribute('aria-labelledby','t'+i);painel(c.geral||c.fis?c.nome:`Competência ${i+1}: ${c.nome}`,c.desc,c.itens)};
 $('comps').onclick=e=>{const b=e.target.closest('.comp');if(!b)return;mostra(+b.id.slice(1));if(innerWidth<=1180){const r=$('pain').getBoundingClientRect();if(r.top>innerHeight*.45)$('pain').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
-$('comps').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();mostra((atual+d+D.length)%D.length);$('t'+atual).focus()};
+$('comps').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();{const L=doGrupo();mostra(L[(L.indexOf(D[atual])+d+L.length)%L.length].i)};$('t'+atual).focus()};
 const busca=()=>{const q=semAcento($('busca').value.trim());$('escolha').hidden=!!q;if(!q)return mostra(atual);
-  const its=D.flatMap(c=>c.itens.filter(h=>casa(h,c,q,semAcento)||q.length>2&&q.split(/\s+/).every(p=>semAcento((window.ASSUNTOS[h.id]||[]).join(' ')).includes(p))));
-  painel('Resultado da busca',its.length===1?'1 encontrado':its.length+' encontrados',its)};
+  const its=D.flatMap(c=>c.itens.filter(h=>!h.breve&&(casa(h,c,q,semAcento)||q.length>2&&q.split(/\s+/).every(p=>semAcento((window.ASSUNTOS[h.id]||[]).join(' ')).includes(p)))));
+  painel('Resultado da busca',its.length===1?'1 encontrado':its.length+' encontrados',its,true)};
 $('busca').oninput=busca;mostra(0);
 $('inicio').addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))ondeEstava=scrollY},true);
 
 const ficha=h=>{
   const c=h.c,sim=ehSim(h);cor($('topo'),c);$('fn').textContent=h.cod;$('ft').textContent=h.nome;$('fd').textContent=h.desc;
-  $('fc').textContent='Início'+(c.geral?' / Simulados completos':` / Competência ${c.i+1}: ${c.nome}`);
-  $('irmas').innerHTML=c.itens.map(x=>`<a href="#${x.id}" ${x===h?'aria-current="page"':''} title="${x.nome}">${x.cod}</a>`).join('');
+  const dn=DISC[dd(c)].nome;$('fs').textContent=dn;$('fc').href=c.fis?'#fisica':'#matematica';$('fc').textContent=dn+(c.geral?' / Simulados completos':c.fis?` / ${c.nome}`:` / Competência ${c.i+1}: ${c.nome}`);
+  $('irmas').innerHTML=c.itens.filter(x=>!x.breve).map(x=>`<a href="#${x.id}" ${x===h?'aria-current="page"':''} title="${x.nome}">${x.cod}</a>`).join('');
   const L=(k,t,v)=>`<a class="bt${v?' v':''}" href="#${h.id}-${k}">${t}</a>`,P=(k,t='Baixar PDF')=>h[k].pdf?`<button class="bt v" data-pdf="${h[k].pdf}">${t}</button>`:'';
-  const passos=[...(sim?[]:[['Estude','Teoria, exemplos, atividades e 20 questões com resolução.',L('material','Abrir material')+P('material')]]),
-    ['Treine',`45 questões ${c.geral?'de todas as competências':sim?'só desta competência':'só desta habilidade'}, com tempo e correção no fim.`,L('simulado','Fazer simulado')+P('simulado')],
+  const passos=[...(sim?[]:[['Estude',c.fis?'Cenas do dia a dia, trilhas de resolução, mapa e 20 questões resolvidas.':'Teoria, exemplos, atividades e 20 questões com resolução.',L('material','Abrir material')+P('material')]]),
+    ['Treine',`${h.nq} questões ${c.fis?'só deste módulo':c.geral?'de todas as competências':sim?'só desta competência':'só desta habilidade'}, com tempo e correção no fim.`,L('simulado','Fazer simulado')+P('simulado')],
     ['Corrija','Imprima o cartão-resposta, pinte e corrija pela câmera do celular.',L('corrigir','Corrigir pela câmera')+L('cartao','Ver cartão-resposta',1)],
-    ['Revise','Confira o gabarito e veja as 45 questões passo a passo, com o erro de cada alternativa.',L('resolucao','Ver resolução')+L('gabarito','Ver gabarito',1)]];
+    ['Revise',`Confira o gabarito e veja as ${h.nq} questões passo a passo, com o erro de cada alternativa.`,L('resolucao','Ver resolução')+L('gabarito','Ver gabarito',1)]];
   $('mats').style.setProperty('--n',passos.length);$('mats').innerHTML=passos.map(([n,d,b],i)=>`<li class="mat"><div class="e"><i>${i+1}</i><h2>${n}</h2></div><p>${d}</p><div class="acoes">${b}</div></li>`).join('');
   const a=window.ASSUNTOS[h.id];$('sobre').hidden=!a;if(a)$('sobre').innerHTML=`<h2>O que você vai ver no material</h2><ul>${a.map(t=>`<li>${t}</li>`).join('')}</ul>`;
-  const i=H.indexOf(h),an=H[i-1],p=H[i+1];$('viz').innerHTML=(an?`<a href="#${an.id}">Anterior: ${an.cod}</a>`:'<span></span>')+(p?`<a href="#${p.id}">Próxima: ${p.cod}</a>`:'');
+  const V=H.filter(x=>dd(x.c)===dd(c)),i=V.indexOf(h),an=V[i-1],p=V[i+1];$('viz').innerHTML=(an?`<a href="#${an.id}">Anterior: ${an.cod}</a>`:'<span></span>')+(p?`<a href="#${p.id}">Próxima: ${p.cod}</a>`:'');
 };
 let aberto='';
 const leitor=(h,k)=>{
   const ler=k==='corrigir',m=h[ler?'cartao':k],nome=ler?'Corrigir cartão':CAMPOS.find(c=>c[0]===k)[1];
-  $('ltit').textContent=`${h.cod}: ${nome}`;$('lpdf').hidden=ler||!m.pdf;$('lpdf').dataset.pdf=m.pdf||'';
+  $('ltit').textContent=`${DISC[dd(h.c)].nome} ${h.cod}: ${nome}`;$('lpdf').hidden=ler||!m.pdf;$('lpdf').dataset.pdf=m.pdf||'';
   if(aberto===h.id+k)return;aberto=h.id+k;
-  if(k==='cartao')$('palco').innerHTML=`<div id="folha" style="height:100%"><div class="w"><img src="${url(m.img)}" alt="Cartão-resposta com 45 questões e código QR"><div><h2>Do papel para o resultado</h2><ol><li>Baixe e imprima o cartão, ou salve a imagem.</li><li>Pinte os círculos com caneta azul ou preta.</li><li>Toque em “Corrigir pela câmera” e fotografe a folha com os quatro quadrados dos cantos.</li><li>Veja na hora as certas, as erradas e a resolução de cada uma.</li></ol><a class="bt" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></div></div>`;
+  if(k==='cartao')$('palco').innerHTML=`<div id="folha" style="height:100%"><div class="w"><img src="${url(m.img)}" alt="Cartão-resposta com ${h.nq} questões e código QR"><div><h2>Do papel para o resultado</h2><ol><li>Baixe e imprima o cartão, ou salve a imagem.</li><li>Pinte os círculos com caneta azul ou preta.</li><li>Toque em “Corrigir pela câmera” e fotografe a folha com os quatro quadrados dos cantos.</li><li>Veja na hora as certas, as erradas e a resolução de cada uma.</li></ol><a class="bt" href="#${h.id}-corrigir">Corrigir pela câmera</a></div></div></div>`;
   else{const f=document.createElement('iframe');f.title=$('ltit').textContent;const p=ler?m.ler:m.web,a=emb(p);if(a)f.srcdoc=a.txt.replace('<head>','<head><scr'+`ipt>window.ANCORA='${p.split('#')[1]||''}'</scr`+'ipt>');else f.src=p;$('palco').replaceChildren(f)}
 };
 const rota=()=>{
-  const s=location.hash.slice(1),[id,k]=s.split('-'),h=acha(id);let v='inicio';if(h)mostra(h.c.i);
+  const s=location.hash.slice(1),[id,k]=s.split('-'),h=acha(id);let v='inicio';if(h)mostra(h.c.i);else if(s==='fisica'||s==='matematica'||!s||s==='inicio'){const d=s==='fisica'?'fis':'mat';if(disc!==d)mostra(D.find(c=>dd(c)===d).i);busca()}
   if(h){v=k&&h[k==='corrigir'?'cartao':k]?'leitor':'ficha';if(v==='leitor')leitor(h,k);else ficha(h);}
   if(v!=='leitor'){aberto='';$('palco').replaceChildren()}
-  for(const i of['inicio','ficha','leitor'])$(i).hidden=i!==v;document.title=h?`${h.cod} | Mar de Exatas`:'Mar de Exatas';
+  for(const i of['inicio','ficha','leitor'])$(i).hidden=i!==v;document.title=h?`${DISC[dd(h.c)].nome} ${h.cod} | Mar de Exatas`:'Mar de Exatas';
   if(v!=='leitor')scrollTo({top:v==='inicio'?ondeEstava:0,behavior:'instant'});
 };
 // Voltar: leva à página imediatamente anterior; se a pessoa entrou direto por um link, sobe um nível
 const pilha=[],aqui=()=>location.hash.slice(1)||'inicio';
 const anota=()=>{const x=aqui();if(pilha[pilha.length-2]===x)pilha.pop();else if(pilha[pilha.length-1]!==x)pilha.push(x)};
-document.addEventListener('click',e=>{if(!e.target.closest('[data-voltar]'))return;const x=aqui();if(pilha.length>1)location.hash=pilha[pilha.length-2];else{pilha.length=0;location.hash=x.includes('-')?x.split('-')[0]:'inicio'}});
+document.addEventListener('click',e=>{if(!e.target.closest('[data-voltar]'))return;const x=aqui();if(pilha.length>1)location.hash=pilha[pilha.length-2];else{pilha.length=0;location.hash=x.includes('-')?x.split('-')[0]:/^f\d/.test(x)?'fisica':'inicio'}});
 addEventListener('hashchange',()=>{anota();rota()});anota();rota();
 
 // Baixar: dentro do Claude usa o recurso de download da página; em um site comum, o link normal
