@@ -67,8 +67,29 @@ window.FISICA=[
     "id": "f3",
     "cod": "M3",
     "nome": "Lançamentos e movimento circular",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Lançamento horizontal e inclinado, rotação, engrenagens, curvas e satélites.",
+    "temas": "lançamento oblíquo horizontal alcance parábola período frequência rpm hertz velocidade angular polia correia engrenagem catraca marcha aceleração centrípeta satélite geoestacionário MCU",
+    "material": {
+     "pdf": "fisica/m03/mar-de-exatas-fisica-M03.pdf",
+     "web": "fisica/m03/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m03/simulado-fisica-M03-caderno-do-aluno.pdf",
+     "web": "fisica/m03/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m03/cartao-resposta-simulado-fisica-M03.pdf",
+     "img": "fisica/m03/cartao.png",
+     "ler": "fisica/m03/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m03/gabarito-simulado-fisica-M03.pdf",
+     "web": "fisica/m03/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m03/resolucao-simulado-fisica-M03.pdf",
+     "web": "fisica/m03/resolucao.html"
+    }
    }
   ]
  },
@@ -298,6 +319,17 @@ window.ASSUNTOS_FISICA={
   "Por que não para na hora?",
   "Dava tempo de pegar o celular?",
   "A corrida contada por um gráfico"
+ ],
+ "f3": [
+  "Duas moedas, um só barulho",
+  "Onde a caixa vai cair?",
+  "A bola que não para no alto",
+  "A melhor inclinação da mangueira",
+  "O que se repete",
+  "Quem corre mais no carrossel?",
+  "Rodas que conversam",
+  "Curva também é aceleração",
+  "Cair sem nunca chegar"
  ],
  "f12": [
   "O que passa pelo fio?",
