@@ -105,8 +105,29 @@ window.FISICA=[
     "id": "f4",
     "cod": "M4",
     "nome": "Leis de Newton",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Inércia, força e aceleração, massa e peso, ação e reação, rampa e elevador.",
+    "temas": "força newton inércia resultante peso normal tração massa ação reação elevador plano inclinado rampa polia roldana airbag cinto dinâmica",
+    "material": {
+     "pdf": "fisica/m04/mar-de-exatas-fisica-M04.pdf",
+     "web": "fisica/m04/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m04/simulado-fisica-M04-caderno-do-aluno.pdf",
+     "web": "fisica/m04/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m04/cartao-resposta-simulado-fisica-M04.pdf",
+     "img": "fisica/m04/cartao.png",
+     "ler": "fisica/m04/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m04/gabarito-simulado-fisica-M04.pdf",
+     "web": "fisica/m04/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m04/resolucao-simulado-fisica-M04.pdf",
+     "web": "fisica/m04/resolucao.html"
+    }
    },
    {
     "id": "f5",
@@ -330,6 +351,17 @@ window.ASSUNTOS_FISICA={
   "Rodas que conversam",
   "Curva também é aceleração",
   "Cair sem nunca chegar"
+ ],
+ "f4": [
+  "Empurrões e puxões",
+  "O ônibus que freia",
+  "O carrinho cheio",
+  "Massa não é peso",
+  "Ninguém empurra sozinho",
+  "O desenho que resolve tudo",
+  "Um puxa o outro",
+  "Por que a rampa ajuda",
+  "A balança no elevador"
  ],
  "f12": [
   "O que passa pelo fio?",
