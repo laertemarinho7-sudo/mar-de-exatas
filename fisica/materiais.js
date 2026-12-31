@@ -415,8 +415,29 @@ window.FISICA=[
     "id": "f14",
     "cod": "M14",
     "nome": "Reflexão e espelhos",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Sombra, reflexão, espelho plano, côncavo e convexo.",
+    "temas": "reflexão espelho plano côncavo convexo luz sombra penumbra imagem foco campo visual periscópio retrovisor óptica geométrica ângulo de incidência",
+    "material": {
+     "pdf": "fisica/m14/mar-de-exatas-fisica-M14.pdf",
+     "web": "fisica/m14/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m14/simulado-fisica-M14-caderno-do-aluno.pdf",
+     "web": "fisica/m14/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m14/cartao-resposta-simulado-fisica-M14.pdf",
+     "img": "fisica/m14/cartao.png",
+     "ler": "fisica/m14/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m14/gabarito-simulado-fisica-M14.pdf",
+     "web": "fisica/m14/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m14/resolucao-simulado-fisica-M14.pdf",
+     "web": "fisica/m14/resolucao.html"
+    }
    },
    {
     "id": "f15",
@@ -631,5 +652,16 @@ window.ASSUNTOS_FISICA={
   "O campo que varia faz corrente",
   "A corrente do contra",
   "Trocar a tensão"
+ ],
+ "f14": [
+  "A luz anda em linha reta",
+  "O ângulo da volta",
+  "Espelho ou parede?",
+  "A imagem no espelho plano",
+  "O que cabe no espelho",
+  "Espelhos que juntam e espalham",
+  "O côncavo tem duas caras",
+  "O convexo vê mais",
+  "A conta que prevê a imagem"
  ]
 };
