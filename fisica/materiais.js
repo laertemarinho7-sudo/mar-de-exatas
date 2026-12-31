@@ -189,8 +189,29 @@ window.FISICA=[
     "id": "f7",
     "cod": "M7",
     "nome": "Torque e equilíbrio",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Torque, alavancas, gangorra, centro de gravidade e apoios.",
+    "temas": "torque momento de uma força alavanca gangorra equilíbrio estático centro de gravidade massa apoio tombar chave de roda guindaste",
+    "material": {
+     "pdf": "fisica/m07/mar-de-exatas-fisica-M07.pdf",
+     "web": "fisica/m07/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m07/simulado-fisica-M07-caderno-do-aluno.pdf",
+     "web": "fisica/m07/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m07/cartao-resposta-simulado-fisica-M07.pdf",
+     "img": "fisica/m07/cartao.png",
+     "ler": "fisica/m07/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m07/gabarito-simulado-fisica-M07.pdf",
+     "web": "fisica/m07/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m07/resolucao-simulado-fisica-M07.pdf",
+     "web": "fisica/m07/resolucao.html"
+    }
    },
    {
     "id": "f8",
@@ -426,6 +447,17 @@ window.ASSUNTOS_FISICA={
   "Quando batem e grudam",
   "Quica ou gruda?",
   "Em duas direções"
+ ],
+ "f7": [
+  "A maçaneta no lugar certo",
+  "Um nome para o que faz girar",
+  "A gangorra equilibrada",
+  "Três jeitos de usar uma alavanca",
+  "O contrapeso do guindaste",
+  "Onde o peso mora",
+  "Tomba ou não tomba?",
+  "Dois apoios, uma carga",
+  "A alavanca que você carrega"
  ],
  "f12": [
   "O que passa pelo fio?",
