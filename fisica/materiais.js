@@ -217,8 +217,29 @@ window.FISICA=[
     "id": "f8",
     "cod": "M8",
     "nome": "Hidrostática",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Pressão, densidade, vasos comunicantes, Pascal e empuxo.",
+    "temas": "pressão densidade líquido fluido Stevin Pascal Arquimedes empuxo flutuar atmosférica macaco hidráulico caixa d’água tubo em &#85; vazão mangueira",
+    "material": {
+     "pdf": "fisica/m08/mar-de-exatas-fisica-M08.pdf",
+     "web": "fisica/m08/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m08/simulado-fisica-M08-caderno-do-aluno.pdf",
+     "web": "fisica/m08/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m08/cartao-resposta-simulado-fisica-M08.pdf",
+     "img": "fisica/m08/cartao.png",
+     "ler": "fisica/m08/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m08/gabarito-simulado-fisica-M08.pdf",
+     "web": "fisica/m08/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m08/resolucao-simulado-fisica-M08.pdf",
+     "web": "fisica/m08/resolucao.html"
+    }
    }
   ]
  },
@@ -458,6 +479,17 @@ window.ASSUNTOS_FISICA={
   "Tomba ou não tomba?",
   "Dois apoios, uma carga",
   "A alavanca que você carrega"
+ ],
+ "f8": [
+  "A mesma força, outra marca",
+  "Quanto cabe em cada pedaço",
+  "A dor no ouvido",
+  "O oceano de ar",
+  "A água procura o nível",
+  "O truque da oficina",
+  "Mais leve na piscina",
+  "Boia ou afunda?",
+  "Com o dedo na mangueira"
  ],
  "f12": [
   "O que passa pelo fio?",
