@@ -377,8 +377,29 @@ window.FISICA=[
     "id": "f13",
     "cod": "M13",
     "nome": "Magnetismo e indução",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Ímãs, campo magnético, eletroímã, motor, indução, gerador e transformador.",
+    "temas": "magnetismo ímã polo bússola campo magnético corrente eletroímã bobina motor força magnética indução eletromagnética faraday lenz gerador transformador fogão de indução",
+    "material": {
+     "pdf": "fisica/m13/mar-de-exatas-fisica-M13.pdf",
+     "web": "fisica/m13/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m13/simulado-fisica-M13-caderno-do-aluno.pdf",
+     "web": "fisica/m13/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m13/cartao-resposta-simulado-fisica-M13.pdf",
+     "img": "fisica/m13/cartao.png",
+     "ler": "fisica/m13/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m13/gabarito-simulado-fisica-M13.pdf",
+     "web": "fisica/m13/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m13/resolucao-simulado-fisica-M13.pdf",
+     "web": "fisica/m13/resolucao.html"
+    }
    }
   ]
  },
@@ -599,5 +620,16 @@ window.ASSUNTOS_FISICA={
   "A pilha “fraca” que ainda serve",
   "Como medir sem atrapalhar",
   "Por que o disjuntor caiu?"
+ ],
+ "f13": [
+  "Ímãs e seus polos",
+  "O campo em volta",
+  "Corrente faz ímã",
+  "Um ímã que liga e desliga",
+  "O fio que é empurrado",
+  "A carga que faz curva",
+  "O campo que varia faz corrente",
+  "A corrente do contra",
+  "Trocar a tensão"
  ]
 };
