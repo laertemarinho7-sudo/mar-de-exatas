@@ -321,8 +321,29 @@ window.FISICA=[
     "id": "f11",
     "cod": "M11",
     "nome": "Eletrostática",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Cargas, eletrização, força, campo, tensão, raios e blindagem.",
+    "temas": "eletrostática carga elétrica elétron próton eletrização atrito contato indução coulomb campo elétrico potencial tensão raio para-raios gaiola de faraday blindagem condutor isolante capacitor",
+    "material": {
+     "pdf": "fisica/m11/mar-de-exatas-fisica-M11.pdf",
+     "web": "fisica/m11/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m11/simulado-fisica-M11-caderno-do-aluno.pdf",
+     "web": "fisica/m11/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m11/cartao-resposta-simulado-fisica-M11.pdf",
+     "img": "fisica/m11/cartao.png",
+     "ler": "fisica/m11/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m11/gabarito-simulado-fisica-M11.pdf",
+     "web": "fisica/m11/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m11/resolucao-simulado-fisica-M11.pdf",
+     "web": "fisica/m11/resolucao.html"
+    }
    },
    {
     "id": "f12",
@@ -553,6 +574,17 @@ window.ASSUNTOS_FISICA={
   "Quem está no centro?",
   "Por que faz calor em dezembro",
   "A Lua muda de cara"
+ ],
+ "f11": [
+  "Dois tipos de carga",
+  "Três jeitos de eletrizar",
+  "Quem deixa passar",
+  "Quanto se puxam",
+  "A região em volta",
+  "Altura elétrica",
+  "Quando o ar não segura mais",
+  "A casca que protege",
+  "Trabalhos para a carga parada"
  ],
  "f12": [
   "O que passa pelo fio?",
