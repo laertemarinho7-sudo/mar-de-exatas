@@ -481,8 +481,29 @@ window.FISICA=[
     "id": "f16",
     "cod": "M16",
     "nome": "Ondas",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Tipos, frequência, eco, difração, interferência e Doppler.",
+    "temas": "onda frequência comprimento de onda período amplitude espectro eletromagnético reflexão eco radar sonar refração difração interferência doppler ressonância polarização tsunami",
+    "material": {
+     "pdf": "fisica/m16/mar-de-exatas-fisica-M16.pdf",
+     "web": "fisica/m16/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m16/simulado-fisica-M16-caderno-do-aluno.pdf",
+     "web": "fisica/m16/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m16/cartao-resposta-simulado-fisica-M16.pdf",
+     "img": "fisica/m16/cartao.png",
+     "ler": "fisica/m16/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m16/gabarito-simulado-fisica-M16.pdf",
+     "web": "fisica/m16/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m16/resolucao-simulado-fisica-M16.pdf",
+     "web": "fisica/m16/resolucao.html"
+    }
    },
    {
     "id": "f17",
@@ -695,5 +716,16 @@ window.ASSUNTOS_FISICA={
   "Vidros que juntam e espalham",
   "A câmera que você carrega",
   "Quando a imagem erra o alvo"
+ ],
+ "f16": [
+  "O que viaja na onda",
+  "Dois jeitos de classificar",
+  "As medidas da onda",
+  "Quanto ela anda",
+  "A família da luz",
+  "Bate e volta",
+  "A onda contorna",
+  "Onda mais onda",
+  "A fonte que se move"
  ]
 };
