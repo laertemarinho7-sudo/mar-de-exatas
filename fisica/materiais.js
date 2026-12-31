@@ -161,8 +161,29 @@ window.FISICA=[
     "id": "f6",
     "cod": "M6",
     "nome": "Impulso e quantidade de movimento",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Impulso, airbag, recuo, colisões e conservação.",
+    "temas": "impulso quantidade de movimento momento linear colisão batida airbag capacete recuo foguete elástica inelástica conservação sistema isolado explosão",
+    "material": {
+     "pdf": "fisica/m06/mar-de-exatas-fisica-M06.pdf",
+     "web": "fisica/m06/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m06/simulado-fisica-M06-caderno-do-aluno.pdf",
+     "web": "fisica/m06/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m06/cartao-resposta-simulado-fisica-M06.pdf",
+     "img": "fisica/m06/cartao.png",
+     "ler": "fisica/m06/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m06/gabarito-simulado-fisica-M06.pdf",
+     "web": "fisica/m06/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m06/resolucao-simulado-fisica-M06.pdf",
+     "web": "fisica/m06/resolucao.html"
+    }
    },
    {
     "id": "f7",
@@ -394,6 +415,17 @@ window.ASSUNTOS_FISICA={
   "A curva na chuva",
   "No alto e no fundo",
   "A água que fugiu"
+ ],
+ "f6": [
+  "Difícil de parar",
+  "O movimento tem sentido",
+  "O empurrão que dura",
+  "O ovo, o pano e o airbag",
+  "Ninguém de fora",
+  "Recuo: um vai, o outro volta",
+  "Quando batem e grudam",
+  "Quica ou gruda?",
+  "Em duas direções"
  ],
  "f12": [
   "O que passa pelo fio?",
