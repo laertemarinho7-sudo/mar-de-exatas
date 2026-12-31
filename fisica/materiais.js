@@ -133,8 +133,29 @@ window.FISICA=[
     "id": "f5",
     "cod": "M5",
     "nome": "Atrito e força centrípeta",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Atrito, freada, ladeira, curvas, lombada e loop.",
+    "temas": "atrito estático cinético coeficiente freio ABS pneu freada rampa ladeira força centrípeta curva derrapagem loop lombada centrífuga sobrelevação",
+    "material": {
+     "pdf": "fisica/m05/mar-de-exatas-fisica-M05.pdf",
+     "web": "fisica/m05/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m05/simulado-fisica-M05-caderno-do-aluno.pdf",
+     "web": "fisica/m05/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m05/cartao-resposta-simulado-fisica-M05.pdf",
+     "img": "fisica/m05/cartao.png",
+     "ler": "fisica/m05/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m05/gabarito-simulado-fisica-M05.pdf",
+     "web": "fisica/m05/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m05/resolucao-simulado-fisica-M05.pdf",
+     "web": "fisica/m05/resolucao.html"
+    }
    },
    {
     "id": "f6",
@@ -362,6 +383,17 @@ window.ASSUNTOS_FISICA={
   "Um puxa o outro",
   "Por que a rampa ajuda",
   "A balança no elevador"
+ ],
+ "f5": [
+  "O atrito que ajuda",
+  "O armário teimoso",
+  "Do que o atrito depende?",
+  "Freada na chuva",
+  "Fica ou desce?",
+  "Quem puxa para o centro?",
+  "A curva na chuva",
+  "No alto e no fundo",
+  "A água que fugiu"
  ],
  "f12": [
   "O que passa pelo fio?",
