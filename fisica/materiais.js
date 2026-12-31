@@ -537,8 +537,29 @@ window.FISICA=[
     "id": "f18",
     "cod": "M18",
     "nome": "Radiação e matéria",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Cor, fóton, efeito fotoelétrico, espectros, raios X, radioatividade e energia nuclear.",
+    "temas": "radiação matéria cor filtro fóton efeito fotoelétrico painel solar espectro fluorescência fosforescência led raios x ionizante radioatividade alfa beta gama meia-vida fissão fusão nuclear",
+    "material": {
+     "pdf": "fisica/m18/mar-de-exatas-fisica-M18.pdf",
+     "web": "fisica/m18/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m18/simulado-fisica-M18-caderno-do-aluno.pdf",
+     "web": "fisica/m18/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m18/cartao-resposta-simulado-fisica-M18.pdf",
+     "img": "fisica/m18/cartao.png",
+     "ler": "fisica/m18/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m18/gabarito-simulado-fisica-M18.pdf",
+     "web": "fisica/m18/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m18/resolucao-simulado-fisica-M18.pdf",
+     "web": "fisica/m18/resolucao.html"
+    }
    }
   ]
  },
@@ -759,5 +780,16 @@ window.ASSUNTOS_FISICA={
   "A corda que canta",
   "O ar que canta",
   "Vibrar junto"
+ ],
+ "f18": [
+  "A cor que volta",
+  "A luz em pacotes",
+  "A luz que arranca elétrons",
+  "A assinatura dos átomos",
+  "Tudo que é quente brilha",
+  "Radiação que machuca",
+  "Núcleos instáveis",
+  "O relógio que cai pela metade",
+  "Energia do núcleo"
  ]
 };
