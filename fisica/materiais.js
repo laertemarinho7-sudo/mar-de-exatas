@@ -509,8 +509,29 @@ window.FISICA=[
     "id": "f17",
     "cod": "M17",
     "nome": "Som",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Altura, intensidade, decibel, timbre, eco, cordas e tubos.",
+    "temas": "som frequência grave agudo altura intensidade decibel timbre eco reverberação corda tubo harmônico ressonância batimento ultrassom infrassom audição acústica",
+    "material": {
+     "pdf": "fisica/m17/mar-de-exatas-fisica-M17.pdf",
+     "web": "fisica/m17/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m17/simulado-fisica-M17-caderno-do-aluno.pdf",
+     "web": "fisica/m17/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m17/cartao-resposta-simulado-fisica-M17.pdf",
+     "img": "fisica/m17/cartao.png",
+     "ler": "fisica/m17/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m17/gabarito-simulado-fisica-M17.pdf",
+     "web": "fisica/m17/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m17/resolucao-simulado-fisica-M17.pdf",
+     "web": "fisica/m17/resolucao.html"
+    }
    },
    {
     "id": "f18",
@@ -727,5 +748,16 @@ window.ASSUNTOS_FISICA={
   "A onda contorna",
   "Onda mais onda",
   "A fonte que se move"
+ ],
+ "f17": [
+  "O ar que aperta e afrouxa",
+  "Grave e agudo",
+  "Forte e fraco",
+  "O decibel",
+  "A assinatura do som",
+  "O som que volta",
+  "A corda que canta",
+  "O ar que canta",
+  "Vibrar junto"
  ]
 };
