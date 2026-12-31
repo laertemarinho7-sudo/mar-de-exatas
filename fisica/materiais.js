@@ -443,8 +443,29 @@ window.FISICA=[
     "id": "f15",
     "cod": "M15",
     "nome": "Refração, lentes e visão",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Índice de refração, reflexão total, cores, lentes, olho e óculos.",
+    "temas": "refração índice de refração snell reflexão total fibra óptica miragem dispersão prisma arco-íris lente convergente divergente lupa olho miopia hipermetropia presbiopia grau dioptria",
+    "material": {
+     "pdf": "fisica/m15/mar-de-exatas-fisica-M15.pdf",
+     "web": "fisica/m15/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m15/simulado-fisica-M15-caderno-do-aluno.pdf",
+     "web": "fisica/m15/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m15/cartao-resposta-simulado-fisica-M15.pdf",
+     "img": "fisica/m15/cartao.png",
+     "ler": "fisica/m15/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m15/gabarito-simulado-fisica-M15.pdf",
+     "web": "fisica/m15/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m15/resolucao-simulado-fisica-M15.pdf",
+     "web": "fisica/m15/resolucao.html"
+    }
    }
   ]
  },
@@ -663,5 +684,16 @@ window.ASSUNTOS_FISICA={
   "O côncavo tem duas caras",
   "O convexo vê mais",
   "A conta que prevê a imagem"
+ ],
+ "f15": [
+  "A luz entorta",
+  "Quanto o meio freia",
+  "A regra do desvio",
+  "Mais raso do que parece",
+  "Quando a luz não consegue sair",
+  "A luz branca se abre",
+  "Vidros que juntam e espalham",
+  "A câmera que você carrega",
+  "Quando a imagem erra o alvo"
  ]
 };
