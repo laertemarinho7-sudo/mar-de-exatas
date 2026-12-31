@@ -575,8 +575,29 @@ window.FISICA=[
     "id": "f19",
     "cod": "M19",
     "nome": "Calor e mudanças de estado",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Temperatura, calor específico, trocas, propagação, dilatação e mudanças de estado.",
+    "temas": "calor temperatura termômetro celsius fahrenheit kelvin calor específico capacidade térmica equilíbrio térmico condução convecção irradiação dilatação fusão vaporização evaporação ebulição calor latente diagrama de fases panela de pressão BTU",
+    "material": {
+     "pdf": "fisica/m19/mar-de-exatas-fisica-M19.pdf",
+     "web": "fisica/m19/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m19/simulado-fisica-M19-caderno-do-aluno.pdf",
+     "web": "fisica/m19/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m19/cartao-resposta-simulado-fisica-M19.pdf",
+     "img": "fisica/m19/cartao.png",
+     "ler": "fisica/m19/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m19/gabarito-simulado-fisica-M19.pdf",
+     "web": "fisica/m19/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m19/resolucao-simulado-fisica-M19.pdf",
+     "web": "fisica/m19/resolucao.html"
+    }
    },
    {
     "id": "f20",
@@ -791,5 +812,16 @@ window.ASSUNTOS_FISICA={
   "Núcleos instáveis",
   "O relógio que cai pela metade",
   "Energia do núcleo"
+ ],
+ "f19": [
+  "Temperatura não é calor",
+  "Três escalas",
+  "Uns esquentam mais fácil",
+  "Misturar e equilibrar",
+  "Três caminhos do calor",
+  "Quente, maior",
+  "Mudar sem esquentar",
+  "A pressão também decide",
+  "Quanto tempo leva"
  ]
 };
