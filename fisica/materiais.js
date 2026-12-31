@@ -603,8 +603,29 @@ window.FISICA=[
     "id": "f20",
     "cod": "M20",
     "nome": "Gases e termodinâmica",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Pressão, volume e temperatura, primeira e segunda leis, motor, geladeira e rendimento.",
+    "temas": "gás pressão volume temperatura kelvin isotérmica isobárica isovolumétrica equação geral clapeyron mol primeira lei energia interna trabalho diagrama PV ciclo rendimento carnot segunda lei entropia motor quatro tempos otto geladeira",
+    "material": {
+     "pdf": "fisica/m20/mar-de-exatas-fisica-M20.pdf",
+     "web": "fisica/m20/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m20/simulado-fisica-M20-caderno-do-aluno.pdf",
+     "web": "fisica/m20/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m20/cartao-resposta-simulado-fisica-M20.pdf",
+     "img": "fisica/m20/cartao.png",
+     "ler": "fisica/m20/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m20/gabarito-simulado-fisica-M20.pdf",
+     "web": "fisica/m20/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m20/resolucao-simulado-fisica-M20.pdf",
+     "web": "fisica/m20/resolucao.html"
+    }
    }
   ]
  }
@@ -823,5 +844,16 @@ window.ASSUNTOS_FISICA={
   "Mudar sem esquentar",
   "A pressão também decide",
   "Quanto tempo leva"
+ ],
+ "f20": [
+  "O empurrão das partículas",
+  "Apertar sem esquentar",
+  "Esquentar e deixar crescer",
+  "Esquentar sem poder crescer",
+  "Tudo junto",
+  "A conta da energia",
+  "O trabalho no gráfico",
+  "O motor do carro",
+  "O limite que ninguém passa"
  ]
 };
