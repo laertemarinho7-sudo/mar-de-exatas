@@ -255,8 +255,29 @@ window.FISICA=[
     "id": "f9",
     "cod": "M9",
     "nome": "Trabalho, potência e energia",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Trabalho, energia cinética e potencial, conservação, rendimento e potência.",
+    "temas": "trabalho energia cinética potencial gravitacional elástica mola conservação mecânica potência watt quilowatt-hora rendimento eficiência usina hidrelétrica eólica solar renovável montanha-russa",
+    "material": {
+     "pdf": "fisica/m09/mar-de-exatas-fisica-M09.pdf",
+     "web": "fisica/m09/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m09/simulado-fisica-M09-caderno-do-aluno.pdf",
+     "web": "fisica/m09/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m09/cartao-resposta-simulado-fisica-M09.pdf",
+     "img": "fisica/m09/cartao.png",
+     "ler": "fisica/m09/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m09/gabarito-simulado-fisica-M09.pdf",
+     "web": "fisica/m09/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m09/resolucao-simulado-fisica-M09.pdf",
+     "web": "fisica/m09/resolucao.html"
+    }
    },
    {
     "id": "f10",
@@ -490,6 +511,17 @@ window.ASSUNTOS_FISICA={
   "Mais leve na piscina",
   "Boia ou afunda?",
   "Com o dedo na mangueira"
+ ],
+ "f9": [
+  "Quando a força faz trabalho",
+  "A rampa cobra em distância",
+  "A energia de quem se move",
+  "A energia guardada na altura",
+  "A energia guardada na mola",
+  "A montanha-russa sem motor",
+  "Para onde foi o resto?",
+  "Depressa ou devagar",
+  "Da represa à tomada"
  ],
  "f12": [
   "O que passa pelo fio?",
