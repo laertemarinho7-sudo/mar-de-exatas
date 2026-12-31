@@ -283,8 +283,29 @@ window.FISICA=[
     "id": "f10",
     "cod": "M10",
     "nome": "Gravitação",
-    "desc": "Em produção.",
-    "breve": true
+    "desc": "Força da gravidade, peso em outros mundos, órbitas, Kepler, estações e fases da Lua.",
+    "temas": "gravitação gravidade newton kepler órbita satélite geoestacionário lua fases eclipse marés estações do ano sistema solar planeta heliocêntrico copérnico galileu peso",
+    "material": {
+     "pdf": "fisica/m10/mar-de-exatas-fisica-M10.pdf",
+     "web": "fisica/m10/material.html"
+    },
+    "simulado": {
+     "pdf": "fisica/m10/simulado-fisica-M10-caderno-do-aluno.pdf",
+     "web": "fisica/m10/simulado.html"
+    },
+    "cartao": {
+     "pdf": "fisica/m10/cartao-resposta-simulado-fisica-M10.pdf",
+     "img": "fisica/m10/cartao.png",
+     "ler": "fisica/m10/simulado.html#escanear"
+    },
+    "gabarito": {
+     "pdf": "fisica/m10/gabarito-simulado-fisica-M10.pdf",
+     "web": "fisica/m10/gabarito.html"
+    },
+    "resolucao": {
+     "pdf": "fisica/m10/resolucao-simulado-fisica-M10.pdf",
+     "web": "fisica/m10/resolucao.html"
+    }
    }
   ]
  },
@@ -522,6 +543,16 @@ window.ASSUNTOS_FISICA={
   "Para onde foi o resto?",
   "Depressa ou devagar",
   "Da represa à tomada"
+ ],
+ "f10": [
+  "A maçã e a Lua",
+  "Mais longe, bem mais fraca",
+  "O seu peso em outros mundos",
+  "Cair em volta da Terra",
+  "As regras de Kepler",
+  "Quem está no centro?",
+  "Por que faz calor em dezembro",
+  "A Lua muda de cara"
  ],
  "f12": [
   "O que passa pelo fio?",
