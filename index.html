@@ -101,7 +101,7 @@ const DISC={mat:{nome:'Matemática',sub:'Matemática para o ENEM, habilidade por
  fis:{nome:'Física',sub:'Física para o ENEM, da cena do dia a dia à fórmula, com Laerte Marinho.',et:'Escolha um assunto',es:'Os módulos aparecem logo abaixo.',capa:'fisica/apostila/capa.jpg',ap:'',vols:vol('fisica/apostila/',['Apostila','Apostila_Mar_de_Exatas_Fisica'],['Simulados','Simulados_Mar_de_Exatas_Fisica'],['Resoluções','Resolucoes_Mar_de_Exatas_Fisica'],['Gabaritos','Gabaritos_Mar_de_Exatas_Fisica'])}};
 const dd=c=>c.fis?'fis':'mat';
 D.forEach((c,i)=>{c.i=i;c.k=c.fis?i-NMAT:i;c.itens=c.itens||[...c.habilidades,c.simulado];c.itens.forEach(h=>{h.c=c;h.nq=c.fis?20:45;if(!h.breve)H.push(h)})});
-{const n=H.filter(h=>h.c.fis).length;DISC.fis.ap=`Quatro volumes com os ${n} módulos prontos. Crescem a cada módulo novo.`}
+{const n=H.filter(h=>h.c.fis).length;DISC.fis.ap=`Quatro volumes, com os ${n} módulos reunidos.`}
 const ehSim=h=>h.c.geral||h===h.c.simulado,totSim=GERAL.itens.filter(h=>h.simulado).length;
 const pronto=h=>CAMPOS.some(([k])=>h[k]),acha=id=>H.find(h=>h.id===id);
 const onda=n=>{let p='';for(let x=0;x<=1000;x+=20)p+=`L${x} ${(46+34*Math.sin(x/1000*Math.PI*2*(1.2+n%3*.3)+n*1.7)).toFixed(1)}`;return`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100${p}L1000 100Z"/></svg>`};
